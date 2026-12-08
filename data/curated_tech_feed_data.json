@@ -1,11 +1,96 @@
 [
   {
-    "id": "arjun_prabhulal_github_6061561620090336303",
+    "id": "sidu_ponnappa_github_6644311212892826344",
+    "title": "kaiwren pushed principles",
+    "link": "https://github.com/realfastAI/principles/compare/5e5bc823f3...bb78edc51b",
+    "pub_date": "08 Dec 2026",
+    "timestamp": 1796752417,
+    "summary": "kaiwren pushed to main in realfastAI/principles · December 1, 2026 20:04 1 commit to main bb78edc Publish principles 0.1.6 from b8a4a6dbeccc1746afa8705d9a4bd358ba48b2d0",
+    "read_time_mins": 2,
+    "source_id": "sidu_ponnappa_github",
+    "source_name": "Sidu Ponnappa (GitHub)",
+    "source_color": "#b45309",
+    "author": "Sidu Ponnappa",
+    "category": "Systems & Open Source",
+    "topics": [
+      "Systems"
+    ]
+  },
+  {
+    "id": "sidu_ponnappa_github_897916928548771573",
+    "title": "kaiwren forked kaiwren/principles from realfastAI/principles",
+    "link": "https://github.com/kaiwren/principles",
+    "pub_date": "08 Dec 2026",
+    "timestamp": 1796752417,
+    "summary": "kaiwren forked realfastAI/principles from kaiwren/principles · November 21, 2026 05:04 kaiwren/principles Tighter harness, longer leash: agents you can leave running Updated Nov 20",
+    "read_time_mins": 2,
+    "source_id": "sidu_ponnappa_github",
+    "source_name": "Sidu Ponnappa (GitHub)",
+    "source_color": "#b45309",
+    "author": "Sidu Ponnappa",
+    "category": "Systems & Open Source",
+    "topics": [
+      "Systems"
+    ]
+  },
+  {
+    "id": "sidu_ponnappa_github_5366655165643459516",
+    "title": "kaiwren closed an issue in principles",
+    "link": "https://github.com/realfastAI/principles/issues/1",
+    "pub_date": "08 Dec 2026",
+    "timestamp": 1796752417,
+    "summary": "kaiwren closed an issue in realfastAI/principles · November 20, 2026 14:55 Readme Video #1 https://github.com/user-attachments/assets/8bd9d6cb-893e-4422-86f0-ecad91af5aa9",
+    "read_time_mins": 2,
+    "source_id": "sidu_ponnappa_github",
+    "source_name": "Sidu Ponnappa (GitHub)",
+    "source_color": "#b45309",
+    "author": "Sidu Ponnappa",
+    "category": "Systems & Open Source",
+    "topics": [
+      "Systems"
+    ]
+  },
+  {
+    "id": "sidu_ponnappa_github_5366655165643459516",
+    "title": "kaiwren opened an issue in principles",
+    "link": "https://github.com/realfastAI/principles/issues/1",
+    "pub_date": "08 Dec 2026",
+    "timestamp": 1796752417,
+    "summary": "kaiwren opened an issue in realfastAI/principles · November 20, 2026 14:55 Readme Video #1 https://github.com/user-attachments/assets/8bd9d6cb-893e-4422-86f0-ecad91af5aa9",
+    "read_time_mins": 2,
+    "source_id": "sidu_ponnappa_github",
+    "source_name": "Sidu Ponnappa (GitHub)",
+    "source_color": "#b45309",
+    "author": "Sidu Ponnappa",
+    "category": "Systems & Open Source",
+    "topics": [
+      "Systems"
+    ]
+  },
+  {
+    "id": "sidu_ponnappa_github_2407219212972400222",
+    "title": "kaiwren starred Muesli-HQ/muesli",
+    "link": "https://github.com/Muesli-HQ/muesli",
+    "pub_date": "08 Dec 2026",
+    "timestamp": 1796752417,
+    "summary": "kaiwren starred Muesli-HQ/muesli · November 10, 2026 05:56 Muesli-HQ/muesli Muesli: agent-native local meeting transcription + dictation for macOS (Granola + WisprFlow + Littlebird/Screenpipe alternative) Swift 1.7k 2 issues need help Updated Dec 8",
+    "read_time_mins": 2,
+    "source_id": "sidu_ponnappa_github",
+    "source_name": "Sidu Ponnappa (GitHub)",
+    "source_color": "#b45309",
+    "author": "Sidu Ponnappa",
+    "category": "Systems & Open Source",
+    "topics": [
+      "AI & LLMs"
+    ]
+  },
+  {
+    "id": "arjun_prabhulal_github_485895357342883900",
     "title": "arjunprabhulal starred yt-dlp/yt-dlp",
     "link": "https://github.com/yt-dlp/yt-dlp",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
-    "summary": "arjunprabhulal starred yt-dlp/yt-dlp · November 27, 2026 16:28 yt-dlp/yt-dlp A feature-rich command-line audio/video downloader Python 214k Updated Dec 6",
+    "timestamp": 1796752417,
+    "summary": "arjunprabhulal starred yt-dlp/yt-dlp · November 27, 2026 16:28 yt-dlp/yt-dlp A feature-rich command-line audio/video downloader Python 214k Updated Dec 8",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
     "source_name": "Arjun Prabhulal (GitHub)",
@@ -17,12 +102,12 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_2503488028776525512",
+    "id": "arjun_prabhulal_github_5561098588492486146",
     "title": "arjunprabhulal starred BaaRai/ARTEX",
     "link": "https://github.com/BaaRai/ARTEX",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
-    "summary": "arjunprabhulal starred BaaRai/ARTEX · November 25, 2026 07:11 BaaRai/ARTEX ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, … Go 34.2k Updated Dec 8",
+    "timestamp": 1796752417,
+    "summary": "arjunprabhulal starred BaaRai/ARTEX · November 25, 2026 07:11 BaaRai/ARTEX ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, … Go 34.7k Updated Dec 8",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
     "source_name": "Arjun Prabhulal (GitHub)",
@@ -34,11 +119,11 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_5356192281986394754",
+    "id": "arjun_prabhulal_github_5413709717001161662",
     "title": "arjunprabhulal starred tomasonjo/diffbot-kg-chatbot",
     "link": "https://github.com/tomasonjo/diffbot-kg-chatbot",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
+    "timestamp": 1796752417,
     "summary": "arjunprabhulal starred tomasonjo/diffbot-kg-chatbot · November 17, 2026 17:36 tomasonjo/diffbot-kg-chatbot Knowledge graph construction and RAG demo using Diffbot and Neo4j Jupyter Notebook 198 Updated Aug 8, 2024",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
@@ -51,11 +136,11 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_3642016528568582076",
+    "id": "arjun_prabhulal_github_6563444891150836975",
     "title": "arjunprabhulal starred FinancePy-Org/FinancePy",
     "link": "https://github.com/FinancePy-Org/FinancePy",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
+    "timestamp": 1796752417,
     "summary": "arjunprabhulal starred FinancePy-Org/FinancePy · November 17, 2026 17:35 FinancePy-Org/FinancePy A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit de… Python 3.3k Updated Dec 5",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
@@ -68,11 +153,11 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_5117886767381187985",
+    "id": "arjun_prabhulal_github_4034048266370422488",
     "title": "arjunprabhulal starred Wan-Video/Wan2.1",
     "link": "https://github.com/Wan-Video/Wan2.1",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
+    "timestamp": 1796752417,
     "summary": "arjunprabhulal starred Wan-Video/Wan2.1 · November 17, 2026 08:03 Wan-Video/Wan2.1 Wan: Open and Advanced Large-Scale Video Generative Models Python 17.6k Updated Mar 5",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
@@ -85,11 +170,11 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_3917346402873910723",
+    "id": "arjun_prabhulal_github_2544899551924078453",
     "title": "arjunprabhulal pushed webmcp-extension",
     "link": "https://github.com/arjunprabhulal/webmcp-extension/compare/a75b734b07...ad2c47da13",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
+    "timestamp": 1796752417,
     "summary": "arjunprabhulal pushed to fix/on-device-continued-turn-history in arjunprabhulal/webmcp-extension · November 14, 2026 16:15 2 commits to fix/on-device-continued-turn-history f4ef4de Add additional guardrails and forward support for getFrameId 051a93c Merge pull request GoogleCh...",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
@@ -102,12 +187,12 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_2266044110872771949",
+    "id": "arjun_prabhulal_github_4746056227226443803",
     "title": "arjunprabhulal starred aws/aws-emulator",
     "link": "https://github.com/aws/aws-emulator",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
-    "summary": "arjunprabhulal starred aws/aws-emulator · November 13, 2026 07:13 aws/aws-emulator AWS Emulator is a local emulator of the AWS APIs. Rust 10.5k Updated Dec 7",
+    "timestamp": 1796752417,
+    "summary": "arjunprabhulal starred aws/aws-emulator · November 13, 2026 07:13 aws/aws-emulator AWS Emulator is a local emulator of the AWS APIs. Rust 10.7k Updated Dec 7",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
     "source_name": "Arjun Prabhulal (GitHub)",
@@ -120,12 +205,12 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_1764388069624262683",
+    "id": "arjun_prabhulal_github_4832977276804581223",
     "title": "arjunprabhulal starred GoogleChrome/modern-web-guidance",
     "link": "https://github.com/GoogleChrome/modern-web-guidance",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
-    "summary": "arjunprabhulal starred GoogleChrome/modern-web-guidance · November 13, 2026 07:13 GoogleChrome/modern-web-guidance Keep your coding agent up to date with the latest web best practices 29.6k Updated Dec 7",
+    "timestamp": 1796752417,
+    "summary": "arjunprabhulal starred GoogleChrome/modern-web-guidance · November 13, 2026 07:13 GoogleChrome/modern-web-guidance Keep your coding agent up to date with the latest web best practices 29.7k Updated Dec 7",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
     "source_name": "Arjun Prabhulal (GitHub)",
@@ -137,11 +222,11 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_2923981957784163656",
+    "id": "arjun_prabhulal_github_5349021989348620393",
     "title": "arjunprabhulal starred kevinblanco/shorts-radar",
     "link": "https://github.com/kevinblanco/shorts-radar",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
+    "timestamp": 1796752417,
     "summary": "arjunprabhulal starred kevinblanco/shorts-radar · November 12, 2026 11:20 kevinblanco/shorts-radar Find the YouTube Shorts that beat their own channel in any niche, then let an AI agent turn them into Short proposals you can shoot. Python 6 Updated Oct 27",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
@@ -154,11 +239,11 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_2656087752740079435",
+    "id": "arjun_prabhulal_github_3172069707809698188",
     "title": "arjunprabhulal pushed typescript-sdk",
     "link": "https://github.com/arjunprabhulal/typescript-sdk/compare/1938f8e622...248faeb127",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
+    "timestamp": 1796752417,
     "summary": "arjunprabhulal pushed to fix/sse-client-close-on-dead-stream in arjunprabhulal/typescript-sdk · November 11, 2026 00:25 1 commit to fix/sse-client-close-on-dead-stream 248faeb fix(client): close the SSE transport when its stream ends for good",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
@@ -171,11 +256,11 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_725852947791702936",
+    "id": "arjun_prabhulal_github_666583941008916987",
     "title": "arjunprabhulal commented on pull request modelcontextprotocol/typescript-sdk#3140",
     "link": "https://github.com/modelcontextprotocol/typescript-sdk/pull/3140#discussion_r4532287957",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
+    "timestamp": 1796752417,
     "summary": "arjunprabhulal commented on modelcontextprotocol/typescript-sdk#3140 · November 11, 2026 00:25 arjunprabhulal commented Nov 11, 2026 Fixed in 248faeb: `_closeIfStreamEnded` now skips the close when an `onerror` handler already closed the transport, and a new test asserts `oncl...",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
@@ -188,11 +273,11 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_2416486945722311509",
+    "id": "arjun_prabhulal_github_618896390799591684",
     "title": "arjunprabhulal pushed webmcp-extension",
     "link": "https://github.com/arjunprabhulal/webmcp-extension/compare/c3667c9e95...a75b734b07",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
+    "timestamp": 1796752417,
     "summary": "arjunprabhulal pushed to fix/on-device-continued-turn-history in arjunprabhulal/webmcp-extension · November 9, 2026 15:20 2 commits to fix/on-device-continued-turn-history f2e2c9a Bump @types/node from 22.20.1 to 26.5.1 477497e Adding scroll to long tools descriptions 24 more ...",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
@@ -205,11 +290,11 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_7143015063974064274",
+    "id": "arjun_prabhulal_github_5488012050065402223",
     "title": "arjunprabhulal contributed to google/adk-js",
     "link": "https://github.com/google/adk-js/pull/1206",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
+    "timestamp": 1796752417,
     "summary": "arjunprabhulal merged google/adk-js#1206 · November 9, 2026 14:28 fix(agents): keep a tool's outputKey value when the final event has no text #1206 Link to Issue or Description of Change 1. Link to an existing issue (if applicable): No existing issue. The bug is described belo...",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
@@ -222,11 +307,11 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_github_4867628931278728736",
+    "id": "arjun_prabhulal_github_3190329070072352110",
     "title": "arjunprabhulal contributed to google/adk-js",
     "link": "https://github.com/google/adk-js/pull/1207",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693721,
+    "timestamp": 1796752417,
     "summary": "arjunprabhulal merged google/adk-js#1207 · November 9, 2026 14:28 fix(tools): pass the parent's current state to a reused AgentTool session #1207 Link to Issue or Description of Change 1. Link to an existing issue (if applicable): No existing issue. The bug is described below....",
     "read_time_mins": 2,
     "source_id": "arjun_prabhulal_github",
@@ -239,11 +324,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_4658765857419363867",
+    "id": "fareed_khan_github_4801559458034722305",
     "title": "FareedKhan-dev made this repository public",
     "link": "https://github.com/FareedKhan-dev/memo-vs-rag",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev made FareedKhan-dev/memo-vs-rag public · November 28, 2026 05:37 FareedKhan-dev/memo-vs-rag MeMo (Memory as a Model) rebuilt from its paper and tested against retrieval on MuSiQue: a trained 1.5B memory for a frozen LLM, with every run rep… Jupyter Notebook Upda...",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -257,11 +342,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_5491017224278860801",
+    "id": "fareed_khan_github_2471460950145306631",
     "title": "FareedKhan-dev made this repository public",
     "link": "https://github.com/FareedKhan-dev/thirty-agents",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev made FareedKhan-dev/thirty-agents public · December 1, 2026 23:14 FareedKhan-dev/thirty-agents Thirty AI agent architectures, each built on the production problem it exists for and tested against the simplest design that could solve it. Every… Jupyter Notebook 1...",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -274,11 +359,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_8307842528586610978",
+    "id": "fareed_khan_github_8034848158480713536",
     "title": "FareedKhan-dev starred humansensinglab/OmniFabric",
     "link": "https://github.com/humansensinglab/OmniFabric",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev starred humansensinglab/OmniFabric · December 1, 2026 06:08 humansensinglab/OmniFabric [SIGGRAPH Asia 2026] OmniFabric: Coherent UV Space Texture Synthesis for 3D Garment Reconstruction Python 141 Updated Nov 2",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -291,11 +376,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_4305392740618756055",
+    "id": "fareed_khan_github_1572186552140791197",
     "title": "FareedKhan-dev made this repository public",
     "link": "https://github.com/FareedKhan-dev/explainable-weights",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev made FareedKhan-dev/explainable-weights public · November 24, 2026 09:09 FareedKhan-dev/explainable-weights An AI agent writes every weight of a small transformer as readable code, with tests that check every number in the network can be explained. Python 3 Upda...",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -308,11 +393,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_8831116878807788129",
+    "id": "fareed_khan_github_7442800747372133154",
     "title": "FareedKhan-dev starred bytkim/undertone",
     "link": "https://github.com/bytkim/undertone",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev starred bytkim/undertone · November 20, 2026 04:52 bytkim/undertone Chat with a language model and see what goes on inside it as it talks: the emotions that stand out in each reply, and the words it leans toward at … Python 6 Updated Nov 25",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -325,11 +410,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_472537623253504195",
+    "id": "fareed_khan_github_4962805957934050083",
     "title": "FareedKhan-dev made this repository public",
     "link": "https://github.com/FareedKhan-dev/trillion-serving",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev made FareedKhan-dev/trillion-serving public · November 17, 2026 07:22 FareedKhan-dev/trillion-serving Serving Kimi K3 to 100,000 parallel streams on GB300 NVL72 racks: a capacity planner, a fleet router and a load generator Python 1 Updated Nov 17",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -342,11 +427,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_6233518969327532743",
+    "id": "fareed_khan_github_1110622957992685036",
     "title": "FareedKhan-dev deleted",
     "link": "https://github.com/FareedKhan-dev/production-grade-agentic-system/compare/dfa032f996...0000000000",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev deleted branch refs/heads/v1 in FareedKhan-dev/production-grade-agentic-system · November 16, 2026 12:55 FareedKhan-dev/production-grade-agentic-system Updated Nov 16",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -359,11 +444,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_6872490898553240179",
+    "id": "fareed_khan_github_3838244360305412014",
     "title": "FareedKhan-dev pushed production-grade-agentic-system",
     "link": "https://github.com/FareedKhan-dev/production-grade-agentic-system/compare/f0ce9a73e5...d2b47e2ec4",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev pushed to v1 in FareedKhan-dev/production-grade-agentic-system · November 16, 2026 11:49 1 commit to v1 d2b47e2 WIP: bcrypt in its own thread pool",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -376,11 +461,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_7684577509684181675",
+    "id": "fareed_khan_github_234412132883161256",
     "title": "FareedKhan-dev pushed production-grade-agentic-system",
     "link": "https://github.com/FareedKhan-dev/production-grade-agentic-system/compare/e8f90ec30a...766a2cf055",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev pushed to v1 in FareedKhan-dev/production-grade-agentic-system · November 16, 2026 11:21 1 commit to v1 766a2cf WIP: LOG_LEVEL, tool_called log",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -393,11 +478,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_3789965317392481810",
+    "id": "fareed_khan_github_3588098971704801289",
     "title": "FareedKhan-dev pushed production-grade-agentic-system",
     "link": "https://github.com/FareedKhan-dev/production-grade-agentic-system/compare/7e9b646584...4d75426264",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev pushed to v1 in FareedKhan-dev/production-grade-agentic-system · November 16, 2026 11:06 1 commit to v1 4d75426 WIP: langchain for Langfuse, lint",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -410,11 +495,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_6587640436795900211",
+    "id": "fareed_khan_github_1654580678309561101",
     "title": "FareedKhan-dev deleted",
     "link": "https://github.com/FareedKhan-dev/all-rl-algorithms/compare/e871996f1f...0000000000",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev deleted branch refs/heads/v1 in FareedKhan-dev/all-rl-algorithms · November 16, 2026 09:52 FareedKhan-dev/all-rl-algorithms Updated Nov 16",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -427,11 +512,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_5454107729944236029",
+    "id": "fareed_khan_github_4471760550282322931",
     "title": "FareedKhan-dev pushed all-agentic-architectures",
     "link": "https://github.com/FareedKhan-dev/all-agentic-architectures/compare/82979a7621...7649699ada",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev pushed to v1 in FareedKhan-dev/all-agentic-architectures · November 16, 2026 07:10 2 commits to v1 c5de157 style: ruff format the integration tests 7ec1bf9 fix(llm): replace the default models providers have retired 19 more commits »",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -444,11 +529,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_8754927229960569533",
+    "id": "fareed_khan_github_7026360747914168351",
     "title": "FareedKhan-dev pushed all-agentic-architectures",
     "link": "https://github.com/FareedKhan-dev/all-agentic-architectures/compare/7649699ada...e82faf3e21",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev pushed to main in FareedKhan-dev/all-agentic-architectures · November 16, 2026 07:17 2 commits to main 49c597f chore(main): release 1.0.0 e82faf3 Merge pull request #27 from FareedKhan-dev/release-please--branches--…",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -461,11 +546,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_8126771698955780213",
+    "id": "fareed_khan_github_601684269665386240",
     "title": "FareedKhan-dev deleted",
     "link": "https://github.com/FareedKhan-dev/train-deepseek-r1/compare/8cc740096a...0000000000",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev deleted branch refs/heads/v1 in FareedKhan-dev/train-deepseek-r1 · November 16, 2026 15:35 FareedKhan-dev/train-deepseek-r1 Updated Nov 16",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -478,11 +563,11 @@
     ]
   },
   {
-    "id": "fareed_khan_github_748793833353324351",
+    "id": "fareed_khan_github_3792547073620461203",
     "title": "FareedKhan-dev created a branch",
     "link": "https://github.com/FareedKhan-dev/train-llm-from-scratch/compare/0000000000...928188e78e",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
+    "timestamp": 1796752416,
     "summary": "FareedKhan-dev created a branch in FareedKhan-dev/train-llm-from-scratch · November 16, 2026 04:32 refs/heads/v1 in FareedKhan-dev/train-llm-from-scratch Updated Nov 16",
     "read_time_mins": 2,
     "source_id": "fareed_khan_github",
@@ -495,92 +580,42 @@
     ]
   },
   {
-    "id": "sidu_ponnappa_github_7135437812985327669",
-    "title": "kaiwren pushed principles",
-    "link": "https://github.com/realfastAI/principles/compare/5e5bc823f3...bb78edc51b",
+    "id": "pragmatic_eng_4392897534887313149",
+    "title": "What’s a “software factory” anyway?",
+    "link": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
-    "summary": "kaiwren pushed to main in realfastAI/principles · December 1, 2026 20:04 1 commit to main bb78edc Publish principles 0.1.6 from b8a4a6dbeccc1746afa8705d9a4bd358ba48b2d0",
-    "read_time_mins": 2,
-    "source_id": "sidu_ponnappa_github",
-    "source_name": "Sidu Ponnappa (GitHub)",
-    "source_color": "#b45309",
-    "author": "Sidu Ponnappa",
-    "category": "Systems & Open Source",
+    "timestamp": 1796749168,
+    "summary": "Before we start: The Pragmatic Summit is back for the second year! Save the date: Wednesday, 10 February 2027, in San Francisco , at Convene 100 Stockton. This year’s lineup is already shaping up to be epic with the first few speakers confirmed – and in the coming weeks we’ll ...",
+    "read_time_mins": 17,
+    "source_id": "pragmatic_eng",
+    "source_name": "The Pragmatic Engineer",
+    "source_color": "#f59e0b",
+    "author": "Gergely Orosz",
+    "category": "Big Tech & Engineering Management",
     "topics": [
-      "Systems"
+      "Big Tech"
     ]
   },
   {
-    "id": "sidu_ponnappa_github_6909791549338508967",
-    "title": "kaiwren forked kaiwren/principles from realfastAI/principles",
-    "link": "https://github.com/kaiwren/principles",
+    "id": "bytebytego_1661779460678508091",
+    "title": "How Can a Small LLM Outsmart a Bigger Model",
+    "link": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
     "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
-    "summary": "kaiwren forked realfastAI/principles from kaiwren/principles · November 21, 2026 05:04 kaiwren/principles Tighter harness, longer leash: agents you can leave running Updated Nov 20",
-    "read_time_mins": 2,
-    "source_id": "sidu_ponnappa_github",
-    "source_name": "Sidu Ponnappa (GitHub)",
-    "source_color": "#b45309",
-    "author": "Sidu Ponnappa",
-    "category": "Systems & Open Source",
+    "timestamp": 1796747450,
+    "summary": "Web search built for AI scale (Sponsored) Agents fail on stale, shallow web data. Parallel builds web search APIs for AI agents. Our Search API searches widely, digs deep, and reads pages live, so your agent works from the freshest information on the web. You get accurate, fas...",
+    "read_time_mins": 15,
+    "source_id": "bytebytego",
+    "source_name": "ByteByteGo",
+    "source_color": "#0ea5e9",
+    "author": "Alex Xu",
+    "category": "System Design & Architecture",
     "topics": [
-      "Systems"
-    ]
-  },
-  {
-    "id": "sidu_ponnappa_github_7120918580910253669",
-    "title": "kaiwren closed an issue in principles",
-    "link": "https://github.com/realfastAI/principles/issues/1",
-    "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
-    "summary": "kaiwren closed an issue in realfastAI/principles · November 20, 2026 14:55 Readme Video #1 https://github.com/user-attachments/assets/8bd9d6cb-893e-4422-86f0-ecad91af5aa9",
-    "read_time_mins": 2,
-    "source_id": "sidu_ponnappa_github",
-    "source_name": "Sidu Ponnappa (GitHub)",
-    "source_color": "#b45309",
-    "author": "Sidu Ponnappa",
-    "category": "Systems & Open Source",
-    "topics": [
-      "Systems"
-    ]
-  },
-  {
-    "id": "sidu_ponnappa_github_7120918580910253669",
-    "title": "kaiwren opened an issue in principles",
-    "link": "https://github.com/realfastAI/principles/issues/1",
-    "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
-    "summary": "kaiwren opened an issue in realfastAI/principles · November 20, 2026 14:55 Readme Video #1 https://github.com/user-attachments/assets/8bd9d6cb-893e-4422-86f0-ecad91af5aa9",
-    "read_time_mins": 2,
-    "source_id": "sidu_ponnappa_github",
-    "source_name": "Sidu Ponnappa (GitHub)",
-    "source_color": "#b45309",
-    "author": "Sidu Ponnappa",
-    "category": "Systems & Open Source",
-    "topics": [
-      "Systems"
-    ]
-  },
-  {
-    "id": "sidu_ponnappa_github_1024247611584480528",
-    "title": "kaiwren starred Muesli-HQ/muesli",
-    "link": "https://github.com/Muesli-HQ/muesli",
-    "pub_date": "08 Dec 2026",
-    "timestamp": 1796693720,
-    "summary": "kaiwren starred Muesli-HQ/muesli · November 10, 2026 05:56 Muesli-HQ/muesli Muesli: agent-native local meeting transcription + dictation for macOS (Granola + WisprFlow + Littlebird alternative) Swift 1.7k 2 issues need help Updated Dec 7",
-    "read_time_mins": 2,
-    "source_id": "sidu_ponnappa_github",
-    "source_name": "Sidu Ponnappa (GitHub)",
-    "source_color": "#b45309",
-    "author": "Sidu Ponnappa",
-    "category": "Systems & Open Source",
-    "topics": [
+      "Architecture",
       "AI & LLMs"
     ]
   },
   {
-    "id": "simon_willison_6305667439718054326",
+    "id": "simon_willison_30569652497712899",
     "title": "A web app for running live transcription through Cohere Transcribe 2",
     "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
     "pub_date": "07 Dec 2026",
@@ -597,7 +632,7 @@
     ]
   },
   {
-    "id": "meta_eng_4723849297275817242",
+    "id": "meta_eng_6884622916642595542",
     "title": "Meta Is Contributing Velox to the Linux Foundation",
     "link": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
     "pub_date": "07 Dec 2026",
@@ -614,7 +649,7 @@
     ]
   },
   {
-    "id": "netflix_8691019139913322056",
+    "id": "netflix_1925570523587152265",
     "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
     "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
     "pub_date": "07 Dec 2026",
@@ -631,7 +666,7 @@
     ]
   },
   {
-    "id": "meta_eng_4105425593114368239",
+    "id": "meta_eng_8894058652433528675",
     "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
     "link": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
     "pub_date": "07 Dec 2026",
@@ -650,7 +685,7 @@
     ]
   },
   {
-    "id": "aws_arch_8496728840167346216",
+    "id": "aws_arch_4034605885440837044",
     "title": "How IBM automated IAM access key governance at enterprise scale",
     "link": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/",
     "pub_date": "07 Dec 2026",
@@ -669,7 +704,7 @@
     ]
   },
   {
-    "id": "github_eng_7228647067858581676",
+    "id": "github_eng_848861869206567997",
     "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
     "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
     "pub_date": "07 Dec 2026",
@@ -686,7 +721,7 @@
     ]
   },
   {
-    "id": "fareed_khan_medium_2366116375948087661",
+    "id": "fareed_khan_medium_5239719966775704164",
     "title": "Building a New Kind of RAG System With No Search Step",
     "link": "https://levelup.gitconnected.com/building-a-new-kind-of-rag-system-with-no-search-step-44c98908a609?source=rss-b856005e5ecd------2",
     "pub_date": "07 Dec 2026",
@@ -703,7 +738,7 @@
     ]
   },
   {
-    "id": "bytebytego_4829835141537717027",
+    "id": "bytebytego_5998151975528992187",
     "title": "What Is Machine Unlearning And How It Works",
     "link": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
     "pub_date": "07 Dec 2026",
@@ -720,7 +755,7 @@
     ]
   },
   {
-    "id": "aws_arch_1548608914225273303",
+    "id": "aws_arch_5478078526343437956",
     "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
     "link": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/",
     "pub_date": "07 Dec 2026",
@@ -737,7 +772,7 @@
     ]
   },
   {
-    "id": "aws_arch_4961010061962207693",
+    "id": "aws_arch_6825815582962753548",
     "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
     "link": "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/",
     "pub_date": "07 Dec 2026",
@@ -756,7 +791,7 @@
     ]
   },
   {
-    "id": "aws_arch_562522372718618074",
+    "id": "aws_arch_6820562202185330087",
     "title": "The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI",
     "link": "https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/",
     "pub_date": "07 Dec 2026",
@@ -775,7 +810,7 @@
     ]
   },
   {
-    "id": "aws_arch_8565815313894404348",
+    "id": "aws_arch_3411010260697065748",
     "title": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda",
     "link": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/",
     "pub_date": "07 Dec 2026",
@@ -794,7 +829,7 @@
     ]
   },
   {
-    "id": "martin_fowler_6970673630716757970",
+    "id": "martin_fowler_2676040760682241032",
     "title": "Fragments: December 5",
     "link": "https://martinfowler.com/fragments/2026-12-05.html",
     "pub_date": "05 Dec 2026",
@@ -811,7 +846,7 @@
     ]
   },
   {
-    "id": "bytebytego_7712942604560645825",
+    "id": "bytebytego_9208693562530353357",
     "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
     "link": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
     "pub_date": "05 Dec 2026",
@@ -830,7 +865,7 @@
     ]
   },
   {
-    "id": "meta_eng_7623928615955542124",
+    "id": "meta_eng_607834180862301965",
     "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
     "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
     "pub_date": "04 Dec 2026",
@@ -848,7 +883,7 @@
     ]
   },
   {
-    "id": "fareed_khan_medium_5973407157287748416",
+    "id": "fareed_khan_medium_6579118728257223438",
     "title": "30 AI Agents Every AI Engineer Must Build",
     "link": "https://levelup.gitconnected.com/30-ai-agents-every-ai-engineer-must-build-ad3c4eff6407?source=rss-b856005e5ecd------2",
     "pub_date": "04 Dec 2026",
@@ -865,7 +900,7 @@
     ]
   },
   {
-    "id": "bytebytego_1435859212399772579",
+    "id": "bytebytego_307303899658065230",
     "title": "We're hiring at ByteByteGo",
     "link": "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
     "pub_date": "04 Dec 2026",
@@ -882,7 +917,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_3878199256595494240",
+    "id": "pragmatic_eng_4133798699227051008",
     "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
     "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
     "pub_date": "03 Dec 2026",
@@ -899,7 +934,7 @@
     ]
   },
   {
-    "id": "bytebytego_937724297589659778",
+    "id": "bytebytego_1886283139420702483",
     "title": "Workflows and Durable Execution: Beyond Request-Response",
     "link": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
     "pub_date": "03 Dec 2026",
@@ -916,7 +951,7 @@
     ]
   },
   {
-    "id": "cloudflare_4430496746165744690",
+    "id": "cloudflare_6458533095699411032",
     "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
     "link": "https://blog.cloudflare.com/project-quantum-leap/",
     "pub_date": "03 Dec 2026",
@@ -933,7 +968,7 @@
     ]
   },
   {
-    "id": "stripe_eng_8821177456204042936",
+    "id": "stripe_eng_3460980993577838305",
     "title": "Securing internet commerce with post-quantum cryptography (PQC)",
     "link": "https://stripe.com/blog/pqc",
     "pub_date": "03 Dec 2026",
@@ -950,7 +985,7 @@
     ]
   },
   {
-    "id": "github_eng_1676944782259244859",
+    "id": "github_eng_4010961232090209232",
     "title": "How do you build securely when AI is writing more of the code?",
     "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
     "pub_date": "02 Dec 2026",
@@ -967,7 +1002,7 @@
     ]
   },
   {
-    "id": "meta_eng_7987637165156460069",
+    "id": "meta_eng_7874527921938160449",
     "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
     "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
     "pub_date": "02 Dec 2026",
@@ -984,7 +1019,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_441152750652743112",
+    "id": "pragmatic_eng_5758437747981931747",
     "title": "How Ramp builds with AI",
     "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
     "pub_date": "02 Dec 2026",
@@ -1001,7 +1036,7 @@
     ]
   },
   {
-    "id": "bytebytego_2148135191744737459",
+    "id": "bytebytego_4841380216054713890",
     "title": "How LLMs See a Picture",
     "link": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
     "pub_date": "02 Dec 2026",
@@ -1018,7 +1053,7 @@
     ]
   },
   {
-    "id": "cloudflare_3273592447105303856",
+    "id": "cloudflare_8089687957506362824",
     "title": "Varlock is joining Cloudflare",
     "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
     "pub_date": "02 Dec 2026",
@@ -1035,7 +1070,7 @@
     ]
   },
   {
-    "id": "stripe_eng_7367666891649248972",
+    "id": "stripe_eng_7148069294793582445",
     "title": "Launch global cards faster with Stripe’s managed stablecoin card program",
     "link": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
     "pub_date": "02 Dec 2026",
@@ -1052,7 +1087,7 @@
     ]
   },
   {
-    "id": "bytebytego_8782628195481467181",
+    "id": "bytebytego_8653529090969538765",
     "title": "How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training",
     "link": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
     "pub_date": "01 Dec 2026",
@@ -1071,7 +1106,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_7484604782947475210",
+    "id": "pragmatic_eng_513565161052048090",
     "title": "Inside Ramp's AI Transformation",
     "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
     "pub_date": "01 Dec 2026",
@@ -1088,7 +1123,7 @@
     ]
   },
   {
-    "id": "cloudflare_6494780635267561474",
+    "id": "cloudflare_3119603875276170411",
     "title": "Post-quantum cryptography is still safe",
     "link": "https://blog.cloudflare.com/pq-is-still-safe/",
     "pub_date": "01 Dec 2026",
@@ -1105,7 +1140,7 @@
     ]
   },
   {
-    "id": "datadog_eng_3710547300303464273",
+    "id": "datadog_eng_718075927549860212",
     "title": "Bringing application context to full-host eBPF profiling",
     "link": "https://www.datadoghq.com/blog/engineering/ebpf-profiling-application-context/",
     "pub_date": "01 Dec 2026",
@@ -1122,7 +1157,7 @@
     ]
   },
   {
-    "id": "github_eng_4335818010815657130",
+    "id": "github_eng_1564650013307984544",
     "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
     "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
     "pub_date": "30 Nov 2026",
@@ -1139,7 +1174,7 @@
     ]
   },
   {
-    "id": "netflix_3376018446145282923",
+    "id": "netflix_2282222457305205648",
     "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
     "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
     "pub_date": "30 Nov 2026",
@@ -1156,7 +1191,7 @@
     ]
   },
   {
-    "id": "bytebytego_4289397606779659196",
+    "id": "bytebytego_4124245443237631459",
     "title": "Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs",
     "link": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
     "pub_date": "30 Nov 2026",
@@ -1174,7 +1209,7 @@
     ]
   },
   {
-    "id": "github_eng_6661203826205368719",
+    "id": "github_eng_39735043914674938",
     "title": "Private vulnerability reporting is reshaping open source security on GitHub",
     "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
     "pub_date": "30 Nov 2026",
@@ -1191,7 +1226,7 @@
     ]
   },
   {
-    "id": "datadog_eng_273087536586281056",
+    "id": "datadog_eng_1756434823168886028",
     "title": "Scaling metrics queries for AI workloads with Distributed DataFusion",
     "link": "https://www.datadoghq.com/blog/engineering/distributed-datafusion-metrics-queries/",
     "pub_date": "30 Nov 2026",
@@ -1210,7 +1245,7 @@
     ]
   },
   {
-    "id": "simon_willison_7502135927669592259",
+    "id": "simon_willison_9217424502611961665",
     "title": "Lenny's Podcast: Coding is solved—now what do we do?",
     "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
     "pub_date": "29 Nov 2026",
@@ -1227,7 +1262,7 @@
     ]
   },
   {
-    "id": "fareed_khan_medium_7871773992179381084",
+    "id": "fareed_khan_medium_3727074281193916597",
     "title": "Building Explainable AI with Weight-Space Programming and AI Agents",
     "link": "https://levelup.gitconnected.com/building-explainable-ai-with-weight-space-programming-and-ai-agents-7e13d904dae0?source=rss-b856005e5ecd------2",
     "pub_date": "29 Nov 2026",
@@ -1244,7 +1279,7 @@
     ]
   },
   {
-    "id": "bytebytego_8421944256624265973",
+    "id": "bytebytego_1338732308064812161",
     "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
     "link": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
     "pub_date": "29 Nov 2026",
@@ -1261,7 +1296,7 @@
     ]
   },
   {
-    "id": "simon_willison_5170941457712318403",
+    "id": "simon_willison_9039204713729226669",
     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
     "pub_date": "28 Nov 2026",
@@ -1278,7 +1313,7 @@
     ]
   },
   {
-    "id": "bytebytego_1774921764397066548",
+    "id": "bytebytego_2223887565500320652",
     "title": "⏳ LIMITED TIME OFFER: All in One Interview Prep Black Friday Sale",
     "link": "https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c",
     "pub_date": "27 Nov 2026",
@@ -1295,7 +1330,7 @@
     ]
   },
   {
-    "id": "bytebytego_184413833323327304",
+    "id": "bytebytego_8022030550627767055",
     "title": "The Life of a Database Row: What Really Happens Behind the Scenes",
     "link": "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
     "pub_date": "26 Nov 2026",
@@ -1313,7 +1348,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_9220817573112640793",
+    "id": "pragmatic_eng_3743034131896627561",
     "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
     "link": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
     "pub_date": "25 Nov 2026",
@@ -1330,7 +1365,7 @@
     ]
   },
   {
-    "id": "github_eng_2898831584313162794",
+    "id": "github_eng_7024205405531497975",
     "title": "Art of play in the age of AI",
     "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
     "pub_date": "25 Nov 2026",
@@ -1347,7 +1382,7 @@
     ]
   },
   {
-    "id": "github_eng_1890954240482451869",
+    "id": "github_eng_6852611621680646755",
     "title": "How to choose the next safe step in application modernization",
     "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
     "pub_date": "25 Nov 2026",
@@ -1364,7 +1399,7 @@
     ]
   },
   {
-    "id": "cloudflare_3289768420982493245",
+    "id": "cloudflare_3120810126348289446",
     "title": "Introducing Search for Agents",
     "link": "https://blog.cloudflare.com/search-for-agents/",
     "pub_date": "25 Nov 2026",
@@ -1381,7 +1416,7 @@
     ]
   },
   {
-    "id": "simon_willison_2944971409053471934",
+    "id": "simon_willison_6636021459412501931",
     "title": "Three LLM inflection points in twelve months",
     "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
     "pub_date": "24 Nov 2026",
@@ -1398,7 +1433,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_9056512789522065086",
+    "id": "pragmatic_eng_1397776608718161064",
     "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
     "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
     "pub_date": "24 Nov 2026",
@@ -1415,7 +1450,7 @@
     ]
   },
   {
-    "id": "github_eng_6935846336953403356",
+    "id": "github_eng_4112666912385499729",
     "title": "These are the gifts developers will actually want",
     "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
     "pub_date": "24 Nov 2026",
@@ -1432,7 +1467,7 @@
     ]
   },
   {
-    "id": "simon_willison_8110655384193230931",
+    "id": "simon_willison_6801248997210300329",
     "title": "Ladybird's first alpha release",
     "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
     "pub_date": "23 Nov 2026",
@@ -1449,7 +1484,7 @@
     ]
   },
   {
-    "id": "bytebytego_8035523087658446376",
+    "id": "bytebytego_3755327443802528431",
     "title": "DoorDash Dispatch: Building a Lightning-Fast Delivery System",
     "link": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
     "pub_date": "23 Nov 2026",
@@ -1467,7 +1502,7 @@
     ]
   },
   {
-    "id": "cloudflare_6736847889975370032",
+    "id": "cloudflare_4781933124127300028",
     "title": "Probing DNS at Cloudflare",
     "link": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
     "pub_date": "23 Nov 2026",
@@ -1485,7 +1520,7 @@
     ]
   },
   {
-    "id": "stripe_eng_2538353236108833979",
+    "id": "stripe_eng_5093262955066952692",
     "title": "Custom software, specialized workflows, and other new growth paths from SaaS Platform Summit",
     "link": "https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit",
     "pub_date": "23 Nov 2026",
@@ -1502,7 +1537,7 @@
     ]
   },
   {
-    "id": "bytebytego_7673294303955317838",
+    "id": "bytebytego_2355881569535285444",
     "title": "EP234: Docker vs Kubernetes",
     "link": "https://blog.bytebytego.com/p/ep234-docker-vs-kubernetes",
     "pub_date": "21 Nov 2026",
@@ -1521,7 +1556,7 @@
     ]
   },
   {
-    "id": "cloudflare_2301401298666497494",
+    "id": "cloudflare_5550387377168722254",
     "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
     "link": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
     "pub_date": "20 Nov 2026",
@@ -1538,7 +1573,7 @@
     ]
   },
   {
-    "id": "cloudflare_4046082051446710942",
+    "id": "cloudflare_5330191976297318222",
     "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
     "link": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
     "pub_date": "20 Nov 2026",
@@ -1555,7 +1590,7 @@
     ]
   },
   {
-    "id": "aws_arch_8403522357647485624",
+    "id": "aws_arch_4149108490267635181",
     "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
     "link": "https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/",
     "pub_date": "20 Nov 2026",
@@ -1573,7 +1608,7 @@
     ]
   },
   {
-    "id": "martin_fowler_5098864447562925292",
+    "id": "martin_fowler_6186882927974211868",
     "title": "Fragments: November 20",
     "link": "https://martinfowler.com/fragments/2026-11-20.html",
     "pub_date": "20 Nov 2026",
@@ -1590,7 +1625,7 @@
     ]
   },
   {
-    "id": "cloudflare_9032462817073483516",
+    "id": "cloudflare_8369349336389851810",
     "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
     "link": "https://blog.cloudflare.com/nginx2root/",
     "pub_date": "20 Nov 2026",
@@ -1608,7 +1643,7 @@
     ]
   },
   {
-    "id": "aws_arch_860961167482341459",
+    "id": "aws_arch_3612483055378575240",
     "title": "AI coding agents on Amazon EC2 Mac: How Cognition scales Devin for macOS",
     "link": "https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/",
     "pub_date": "20 Nov 2026",
@@ -1627,7 +1662,7 @@
     ]
   },
   {
-    "id": "aws_arch_2940296338831681910",
+    "id": "aws_arch_753960950174697014",
     "title": "How Country Road Group built a pattern-driven integration solution on AWS",
     "link": "https://aws.amazon.com/blogs/architecture/how-country-road-group-built-a-pattern-driven-integration-solution-on-aws/",
     "pub_date": "19 Nov 2026",
@@ -1644,7 +1679,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_7208381487489925812",
+    "id": "pragmatic_eng_5451334065801221133",
     "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
     "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
     "pub_date": "19 Nov 2026",
@@ -1662,7 +1697,7 @@
     ]
   },
   {
-    "id": "bytebytego_7087941419569655172",
+    "id": "bytebytego_6517093246193571756",
     "title": "The Invisible Systems: What Happens Between Services",
     "link": "https://blog.bytebytego.com/p/the-invisible-systems-what-happens",
     "pub_date": "19 Nov 2026",
@@ -1680,7 +1715,7 @@
     ]
   },
   {
-    "id": "github_eng_2966163312434974974",
+    "id": "github_eng_5188385728629648641",
     "title": "The best things in open source are built together",
     "link": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
     "pub_date": "19 Nov 2026",
@@ -1697,7 +1732,7 @@
     ]
   },
   {
-    "id": "cloudflare_3277914267411104347",
+    "id": "cloudflare_6093011697401827577",
     "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
     "link": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
     "pub_date": "19 Nov 2026",
@@ -1714,7 +1749,7 @@
     ]
   },
   {
-    "id": "stripe_eng_6426501433510364414",
+    "id": "stripe_eng_5159627612764394740",
     "title": "Give your agents controlled access to analyze your data and move funds",
     "link": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
     "pub_date": "19 Nov 2026",
@@ -1731,7 +1766,7 @@
     ]
   },
   {
-    "id": "datadog_eng_7095061292378777268",
+    "id": "datadog_eng_7547945178197926325",
     "title": "How Datadog resolves evolving OpenTelemetry semantics at query time",
     "link": "https://www.datadoghq.com/blog/engineering/semantic-translation-otel/",
     "pub_date": "19 Nov 2026",
@@ -1748,7 +1783,7 @@
     ]
   },
   {
-    "id": "cloudflare_2909263029753480568",
+    "id": "cloudflare_4560407353789090521",
     "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
     "link": "https://blog.cloudflare.com/open-clairic/",
     "pub_date": "18 Nov 2026",
@@ -1766,7 +1801,7 @@
     ]
   },
   {
-    "id": "aws_arch_1942938713449131536",
+    "id": "aws_arch_1049817904805793024",
     "title": "How United Airlines streams database changes to Apache Iceberg with Amazon Data Firehose",
     "link": "https://aws.amazon.com/blogs/architecture/how-united-airlines-streams-database-changes-to-apache-iceberg-with-amazon-data-firehose/",
     "pub_date": "18 Nov 2026",
@@ -1783,7 +1818,7 @@
     ]
   },
   {
-    "id": "aws_arch_8035480403835329457",
+    "id": "aws_arch_5471442669940141731",
     "title": "Resilience testing your agents on Amazon Bedrock AgentCore",
     "link": "https://aws.amazon.com/blogs/architecture/resilience-testing-your-agents-on-amazon-bedrock-agentcore/",
     "pub_date": "18 Nov 2026",
@@ -1802,7 +1837,7 @@
     ]
   },
   {
-    "id": "aws_arch_5026957945951154749",
+    "id": "aws_arch_1348107899883739936",
     "title": "Block DNS threats with Infoblox rules in Amazon Route 53 Resolver DNS Firewall",
     "link": "https://aws.amazon.com/blogs/architecture/block-dns-threats-with-infoblox-rules-in-amazon-route-53-resolver-dns-firewall/",
     "pub_date": "18 Nov 2026",
@@ -1819,7 +1854,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_2745400551807390317",
+    "id": "pragmatic_eng_861903587252071165",
     "title": "Software factories and code reviews with Harjot Gill",
     "link": "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews",
     "pub_date": "18 Nov 2026",
@@ -1836,7 +1871,7 @@
     ]
   },
   {
-    "id": "meta_eng_6740878636360624103",
+    "id": "meta_eng_5837754361719818125",
     "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
     "link": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
     "pub_date": "18 Nov 2026",
@@ -1854,7 +1889,7 @@
     ]
   },
   {
-    "id": "meta_eng_8660073275289515058",
+    "id": "meta_eng_841397758085713339",
     "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
     "link": "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/",
     "pub_date": "18 Nov 2026",
@@ -1871,7 +1906,7 @@
     ]
   },
   {
-    "id": "bytebytego_7999182541331469641",
+    "id": "bytebytego_2617364925462685117",
     "title": "Evals for AI Engineers",
     "link": "https://blog.bytebytego.com/p/evals-for-ai-engineers",
     "pub_date": "18 Nov 2026",
@@ -1889,7 +1924,7 @@
     ]
   },
   {
-    "id": "cloudflare_3433374234410385699",
+    "id": "cloudflare_6198666959688097562",
     "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
     "link": "https://blog.cloudflare.com/java4shell-waf-protection/",
     "pub_date": "18 Nov 2026",
@@ -1906,7 +1941,7 @@
     ]
   },
   {
-    "id": "fareed_khan_medium_4427750852181391133",
+    "id": "fareed_khan_medium_4799520493217484508",
     "title": "Building a Trillion-Parameter LLM Cluster for 100,000 Users",
     "link": "https://aiadvances.org/building-a-trillion-parameter-llm-cluster-for-100-000-users-f577c8138498?source=rss-b856005e5ecd------2",
     "pub_date": "18 Nov 2026",
@@ -1924,7 +1959,7 @@
     ]
   },
   {
-    "id": "martin_fowler_1017806033694708842",
+    "id": "martin_fowler_2895316753821207604",
     "title": "Data Contracts",
     "link": "https://martinfowler.com/articles/data-contracts.html",
     "pub_date": "18 Nov 2026",
@@ -1941,7 +1976,7 @@
     ]
   },
   {
-    "id": "cloudflare_2109044164496625736",
+    "id": "cloudflare_174506527636845327",
     "title": "Quad9’s withdrawal from France: A canary in the coal mine",
     "link": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
     "pub_date": "17 Nov 2026",
@@ -1958,7 +1993,7 @@
     ]
   },
   {
-    "id": "github_eng_6010411213031493906",
+    "id": "github_eng_329421472075962669",
     "title": "Maintainers don’t need more AI bug reports. They need fixes.",
     "link": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
     "pub_date": "17 Nov 2026",
@@ -1975,7 +2010,7 @@
     ]
   },
   {
-    "id": "github_eng_7963683764880453470",
+    "id": "github_eng_5204215061939685513",
     "title": "Building the Agent Host Protocol for sessions that continue across devices",
     "link": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
     "pub_date": "17 Nov 2026",
@@ -1992,7 +2027,7 @@
     ]
   },
   {
-    "id": "netflix_7130646182456201490",
+    "id": "netflix_8735373802924649173",
     "title": "Engineering AI Discover",
     "link": "https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4",
     "pub_date": "17 Nov 2026",
@@ -2009,7 +2044,7 @@
     ]
   },
   {
-    "id": "simon_willison_954894268973057744",
+    "id": "simon_willison_5980427287777635939",
     "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
     "link": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
     "pub_date": "17 Nov 2026",
@@ -2026,24 +2061,7 @@
     ]
   },
   {
-    "id": "bytebytego_7380176602555146779",
-    "title": "Why Thinking More Can Make an LLM Dumb",
-    "link": "https://blog.bytebytego.com/p/why-thinking-more-can-make-an-llm",
-    "pub_date": "17 Nov 2026",
-    "timestamp": 1794933071,
-    "summary": "How much of your week is spent answering questions? (Sponsored) New hires, support, PMs, and your coding agents all need to know how the product works and why it works that way. Today, you’re the one pointing them in the right direction. Unblocked works out what’s current and ...",
-    "read_time_mins": 15,
-    "source_id": "bytebytego",
-    "source_name": "ByteByteGo",
-    "source_color": "#0ea5e9",
-    "author": "Alex Xu",
-    "category": "System Design & Architecture",
-    "topics": [
-      "AI & LLMs"
-    ]
-  },
-  {
-    "id": "pragmatic_eng_7826545305963458777",
+    "id": "pragmatic_eng_8405011579074450111",
     "title": "Inference engineering for software engineers",
     "link": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
     "pub_date": "17 Nov 2026",
@@ -2060,7 +2078,7 @@
     ]
   },
   {
-    "id": "aws_arch_1126435962037420470",
+    "id": "aws_arch_6065564526253872357",
     "title": "How Rakbank built centralized observability at scale with Amazon OpenSearch Service",
     "link": "https://aws.amazon.com/blogs/architecture/how-rakbank-built-centralized-observability-at-scale-with-amazon-opensearch-service/",
     "pub_date": "17 Nov 2026",
@@ -2078,7 +2096,7 @@
     ]
   },
   {
-    "id": "martin_fowler_5839369205765904973",
+    "id": "martin_fowler_1745033934384779884",
     "title": "Deterministic Simulation Testing",
     "link": "https://martinfowler.com/articles/deterministic-simulation-testing.html",
     "pub_date": "17 Nov 2026",
@@ -2095,7 +2113,7 @@
     ]
   },
   {
-    "id": "datadog_eng_2113726638158838419",
+    "id": "datadog_eng_4251961004258333612",
     "title": "How we scaled metrics aggregation by moving durable state into storage",
     "link": "https://www.datadoghq.com/blog/engineering/how-we-scaled-metrics-aggregation/",
     "pub_date": "17 Nov 2026",
@@ -2114,7 +2132,7 @@
     ]
   },
   {
-    "id": "aws_arch_2982941435643330408",
+    "id": "aws_arch_8351181360460179566",
     "title": "Announcing updates to the AWS Well-Architected Framework",
     "link": "https://aws.amazon.com/blogs/architecture/announcing-updates-to-the-aws-well-architected-framework-3/",
     "pub_date": "16 Nov 2026",
@@ -2132,7 +2150,7 @@
     ]
   },
   {
-    "id": "fareed_khan_medium_3423835240438190110",
+    "id": "fareed_khan_medium_8725008698084837758",
     "title": "Building Transportive AI: A Cleaner Way to Code with Agents",
     "link": "https://levelup.gitconnected.com/building-transportive-ai-a-cleaner-way-to-code-with-agents-6dbb28b4ab21?source=rss-b856005e5ecd------2",
     "pub_date": "16 Nov 2026",
@@ -2149,7 +2167,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_4136807919105699684",
+    "id": "pragmatic_eng_6575941921836072858",
     "title": "Software engineering after code becomes cheap with Satya Nadella",
     "link": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
     "pub_date": "16 Nov 2026",
@@ -2166,7 +2184,7 @@
     ]
   },
   {
-    "id": "aws_arch_3594156128865390462",
+    "id": "aws_arch_277178954746058770",
     "title": "How Thermo Fisher Scientific built AI-powered patient matching on AWS",
     "link": "https://aws.amazon.com/blogs/architecture/how-thermo-fisher-scientific-built-ai-powered-patient-matching-on-aws/",
     "pub_date": "13 Nov 2026",
@@ -2184,7 +2202,7 @@
     ]
   },
   {
-    "id": "cloudflare_4564726668534896568",
+    "id": "cloudflare_3527909147384063294",
     "title": "Kitesurf is now open source",
     "link": "https://blog.cloudflare.com/kitesurf-open-source/",
     "pub_date": "13 Nov 2026",
@@ -2201,7 +2219,7 @@
     ]
   },
   {
-    "id": "cloudflare_4983870013823836483",
+    "id": "cloudflare_6620826084584335496",
     "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
     "link": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/",
     "pub_date": "13 Nov 2026",
@@ -2218,7 +2236,7 @@
     ]
   },
   {
-    "id": "fareed_khan_medium_5634044536839701908",
+    "id": "fareed_khan_medium_4281034860330391455",
     "title": "Fusing Tiny 3B LLMs to Rival Claude Opus 5.5 Quality",
     "link": "https://levelup.gitconnected.com/fusing-tiny-3b-llms-to-rival-claude-opus-5-5-quality-08aea4077e8f?source=rss-b856005e5ecd------2",
     "pub_date": "13 Nov 2026",
@@ -2236,7 +2254,7 @@
     ]
   },
   {
-    "id": "meta_eng_6060099855653625540",
+    "id": "meta_eng_3357339012287420549",
     "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
     "link": "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/",
     "pub_date": "13 Nov 2026",
@@ -2255,7 +2273,7 @@
     ]
   },
   {
-    "id": "cloudflare_3601447343988487445",
+    "id": "cloudflare_575029620128243969",
     "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
     "link": "https://blog.cloudflare.com/spend-management/",
     "pub_date": "13 Nov 2026",
@@ -2272,7 +2290,7 @@
     ]
   },
   {
-    "id": "aws_arch_4386056991686706979",
+    "id": "aws_arch_5945129214076000193",
     "title": "Modular regression testing framework built on AWS for large-scale systems",
     "link": "https://aws.amazon.com/blogs/architecture/modular-regression-testing-framework-built-on-aws-for-large-scale-systems/",
     "pub_date": "12 Nov 2026",
@@ -2290,7 +2308,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_7981542030485489819",
+    "id": "pragmatic_eng_5189553098110345344",
     "title": "The Pulse: What can we learn from the Railway hack?",
     "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
     "pub_date": "12 Nov 2026",
@@ -2307,7 +2325,7 @@
     ]
   },
   {
-    "id": "martin_fowler_6811641524118777361",
+    "id": "martin_fowler_1779605991442823462",
     "title": "Bliki: Generated Glossary",
     "link": "https://martinfowler.com/bliki/GeneratedGlossary.html",
     "pub_date": "12 Nov 2026",
@@ -2325,7 +2343,7 @@
     ]
   },
   {
-    "id": "meta_eng_6861512879445982977",
+    "id": "meta_eng_3358297681183796453",
     "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
     "link": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/",
     "pub_date": "11 Nov 2026",
@@ -2344,7 +2362,7 @@
     ]
   },
   {
-    "id": "martin_fowler_8873368194260413162",
+    "id": "martin_fowler_4940595277654205016",
     "title": "Tests as data: ensuring AI-generated code does what we want",
     "link": "https://martinfowler.com/articles/tests-as-data.html",
     "pub_date": "11 Nov 2026",
@@ -2361,7 +2379,7 @@
     ]
   },
   {
-    "id": "meta_eng_4171744698731206026",
+    "id": "meta_eng_2986054403465180718",
     "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
     "link": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/",
     "pub_date": "10 Nov 2026",
@@ -2378,7 +2396,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_3434575493092800854",
+    "id": "pragmatic_eng_5645112720599494540",
     "title": "Software correctness & supply chain security, with Sean Allen",
     "link": "https://newsletter.pragmaticengineer.com/p/software-correctness",
     "pub_date": "10 Nov 2026",
@@ -2395,7 +2413,7 @@
     ]
   },
   {
-    "id": "martin_fowler_3474510818538686102",
+    "id": "martin_fowler_5957071507425864977",
     "title": "Fragments: November 10",
     "link": "https://martinfowler.com/fragments/2026-11-10.html",
     "pub_date": "10 Nov 2026",
@@ -2412,7 +2430,7 @@
     ]
   },
   {
-    "id": "martin_fowler_5041273253126046800",
+    "id": "martin_fowler_4181020309419983297",
     "title": "Long-horizon agents and durable execution",
     "link": "https://martinfowler.com/articles/durable-execution-agents.html",
     "pub_date": "10 Nov 2026",
@@ -2429,7 +2447,7 @@
     ]
   },
   {
-    "id": "simon_willison_180533261879270867",
+    "id": "simon_willison_693332266165360164",
     "title": "Locating the source of a mysterious beep with Claude",
     "link": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
     "pub_date": "09 Nov 2026",
@@ -2446,7 +2464,7 @@
     ]
   },
   {
-    "id": "fareed_khan_medium_1252859341917836837",
+    "id": "fareed_khan_medium_3679241179110192000",
     "title": "Testing Upcoming Qwen 4, It Reaches Opus 5.5 Level",
     "link": "https://levelup.gitconnected.com/testing-upcoming-qwen-4-it-reaches-opus-5-5-level-bd2624873d91?source=rss-b856005e5ecd------2",
     "pub_date": "09 Nov 2026",
@@ -2463,7 +2481,7 @@
     ]
   },
   {
-    "id": "netflix_6314459145916902157",
+    "id": "netflix_4992286554708567164",
     "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
     "link": "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4",
     "pub_date": "09 Nov 2026",
@@ -2480,7 +2498,7 @@
     ]
   },
   {
-    "id": "simon_willison_2286220167653974207",
+    "id": "simon_willison_4989670651425197016",
     "title": "Hide your slop PR descriptions behind",
     "link": "https://simonwillison.net/2026/Nov/9/details-summary/",
     "pub_date": "09 Nov 2026",
@@ -2497,7 +2515,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_362639792745629439",
+    "id": "pragmatic_eng_701244837883406591",
     "title": "The Pragmatic Summit 2027",
     "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-summit-2027",
     "pub_date": "06 Nov 2026",
@@ -2514,7 +2532,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_7046436019517899586",
+    "id": "mitchell_hashimoto_8013958905768978055",
     "title": "Libghostty 1.0",
     "link": "https://mitchellh.com/writing/libghostty-1-0",
     "pub_date": "06 Nov 2026",
@@ -2531,7 +2549,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_7482852865423058616",
+    "id": "pragmatic_eng_6726568901606751333",
     "title": "Scaling Slack and GitHub with Maude Lemaire",
     "link": "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude",
     "pub_date": "05 Nov 2026",
@@ -2550,7 +2568,7 @@
     ]
   },
   {
-    "id": "dropbox_tech_4565583659414114069",
+    "id": "dropbox_tech_5021213160146756502",
     "title": "How two engineer side projects became the agent taking action inside Dropbox",
     "link": "https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox",
     "pub_date": "05 Nov 2026",
@@ -2567,7 +2585,7 @@
     ]
   },
   {
-    "id": "dropbox_tech_3828393889302684483",
+    "id": "dropbox_tech_8093903714716830153",
     "title": "How AI-assisted development helped us build the new Dropbox experience",
     "link": "https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience",
     "pub_date": "05 Nov 2026",
@@ -2584,7 +2602,7 @@
     ]
   },
   {
-    "id": "martin_fowler_8490933357082802791",
+    "id": "martin_fowler_2663063419481360402",
     "title": "The Data Product Platform Navigator",
     "link": "https://martinfowler.com/articles/data-product-platform-nav.html",
     "pub_date": "05 Nov 2026",
@@ -2601,7 +2619,7 @@
     ]
   },
   {
-    "id": "stripe_eng_64694004278875071",
+    "id": "stripe_eng_4882837541298047777",
     "title": "Analyze your Stripe data directly with your agent",
     "link": "https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent",
     "pub_date": "05 Nov 2026",
@@ -2618,7 +2636,7 @@
     ]
   },
   {
-    "id": "datadog_eng_6972949760252234498",
+    "id": "datadog_eng_276586523589852224",
     "title": "How we continuously validate formal specifications in production",
     "link": "https://www.datadoghq.com/blog/engineering/continuous-formal-spec-validation/",
     "pub_date": "05 Nov 2026",
@@ -2635,7 +2653,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_335683643112129263",
+    "id": "pragmatic_eng_7159242527352265153",
     "title": "How software engineering is changing: a tale of two eras",
     "link": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing",
     "pub_date": "03 Nov 2026",
@@ -2652,7 +2670,7 @@
     ]
   },
   {
-    "id": "simon_willison_7585646305069515804",
+    "id": "simon_willison_815440264941480083",
     "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
     "link": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
     "pub_date": "03 Nov 2026",
@@ -2669,7 +2687,7 @@
     ]
   },
   {
-    "id": "simon_willison_9010823636748731855",
+    "id": "simon_willison_7903317256895190468",
     "title": "The U.S. Census Bureau and “Super Intelligence”",
     "link": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
     "pub_date": "02 Nov 2026",
@@ -2687,7 +2705,7 @@
     ]
   },
   {
-    "id": "fareed_khan_medium_4399153940175302900",
+    "id": "fareed_khan_medium_2009098578340516691",
     "title": "Building an Agentic Knowledge Graph for Billions of Events",
     "link": "https://levelup.gitconnected.com/building-an-agentic-knowledge-graph-for-billions-of-events-9348cf08bc50?source=rss-b856005e5ecd------2",
     "pub_date": "02 Nov 2026",
@@ -2705,7 +2723,7 @@
     ]
   },
   {
-    "id": "dan_luu_7865364133194751857",
+    "id": "dan_luu_7134174775725474806",
     "title": "Test/verification technique effectiveness with Astra",
     "link": "https://danluu.com/astra-testing/",
     "pub_date": "02 Nov 2026",
@@ -2722,25 +2740,7 @@
     ]
   },
   {
-    "id": "pragmatic_eng_5776543540439813379",
-    "title": "The Pulse: Anthropic kills the coding interview",
-    "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding",
-    "pub_date": "30 Oct 2026",
-    "timestamp": 1793378271,
-    "summary": "The Pulse is a series covering events, insights, and trends within Big Tech and startups. Today, we cover: Anthropic kills its coding interview. A team at the leading frontier AI company gets zero signal from DSA interviews and so has removed it from the engineering recruitmen...",
-    "read_time_mins": 2,
-    "source_id": "pragmatic_eng",
-    "source_name": "The Pragmatic Engineer",
-    "source_color": "#f59e0b",
-    "author": "Gergely Orosz",
-    "category": "Big Tech & Engineering Management",
-    "topics": [
-      "AI & LLMs",
-      "Leadership & Culture"
-    ]
-  },
-  {
-    "id": "stripe_eng_2220466624616267818",
+    "id": "stripe_eng_7611763687129758099",
     "title": "Stripe on Stripe: What we learned moving $1B in vendor payments to Global Payouts",
     "link": "https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts",
     "pub_date": "30 Oct 2026",
@@ -2757,7 +2757,7 @@
     ]
   },
   {
-    "id": "martin_fowler_5987471834678046228",
+    "id": "martin_fowler_1916121764766868693",
     "title": "Bliki: LLM Voice",
     "link": "https://martinfowler.com/bliki/LLM-Voice.html",
     "pub_date": "29 Oct 2026",
@@ -2774,7 +2774,7 @@
     ]
   },
   {
-    "id": "martin_fowler_2619442823711100172",
+    "id": "martin_fowler_8168228657327402310",
     "title": "Why are good developers so wary of agentic development?",
     "link": "https://martinfowler.com/rachels-ramblings/good-devs-wary.html",
     "pub_date": "29 Oct 2026",
@@ -2791,7 +2791,7 @@
     ]
   },
   {
-    "id": "simon_willison_4035810370616509171",
+    "id": "simon_willison_894504750633960709",
     "title": "The October inflection point for vibe game development",
     "link": "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
     "pub_date": "28 Oct 2026",
@@ -2808,7 +2808,7 @@
     ]
   },
   {
-    "id": "martin_fowler_2928087273715440892",
+    "id": "martin_fowler_386674980746434659",
     "title": "Fragments: October 28",
     "link": "https://martinfowler.com/fragments/2026-10-28.html",
     "pub_date": "28 Oct 2026",
@@ -2825,7 +2825,7 @@
     ]
   },
   {
-    "id": "stripe_eng_8997250147410763100",
+    "id": "stripe_eng_2790688331729603610",
     "title": "How the fastest-growing enterprises on Stripe scale globally",
     "link": "https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally",
     "pub_date": "27 Oct 2026",
@@ -2842,7 +2842,7 @@
     ]
   },
   {
-    "id": "netflix_3943043719255616711",
+    "id": "netflix_4366644647561783498",
     "title": "Making Failure Diagnosis Reliable with Pensive AI",
     "link": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4",
     "pub_date": "26 Oct 2026",
@@ -2859,7 +2859,7 @@
     ]
   },
   {
-    "id": "netflix_3213897137899918364",
+    "id": "netflix_7072439361028343116",
     "title": "Multi‑Ratio Video Resizing for Mobile Feed and Marketing",
     "link": "https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49?source=rss----2615bd06b42e---4",
     "pub_date": "26 Oct 2026",
@@ -2876,7 +2876,7 @@
     ]
   },
   {
-    "id": "fareed_khan_medium_408244514708467480",
+    "id": "fareed_khan_medium_8044959560198459891",
     "title": "Engineering Multi-Agent AI for a 100 GB Data Warehouse",
     "link": "https://levelup.gitconnected.com/engineering-multi-agent-ai-for-a-100-gb-data-warehouse-4ba1ae10374a?source=rss-b856005e5ecd------2",
     "pub_date": "26 Oct 2026",
@@ -2894,7 +2894,7 @@
     ]
   },
   {
-    "id": "dan_luu_8056689898037329804",
+    "id": "dan_luu_4551811567980975936",
     "title": "“We should be more ambitious with the software we build”",
     "link": "https://danluu.com/ambitious/",
     "pub_date": "24 Oct 2026",
@@ -2911,7 +2911,7 @@
     ]
   },
   {
-    "id": "netflix_187952761039073529",
+    "id": "netflix_3994278622135196353",
     "title": "Beyond API Compatibility: Building a Tool to Measure the Blast Radius of Library Changes",
     "link": "https://netflixtechblog.com/beyond-api-compatibility-building-a-tool-to-measure-the-blast-radius-of-library-changes-9474f2fd4f90?source=rss----2615bd06b42e---4",
     "pub_date": "23 Oct 2026",
@@ -2928,7 +2928,7 @@
     ]
   },
   {
-    "id": "netflix_816957982288359531",
+    "id": "netflix_5582644543960939120",
     "title": "Single-tenant Titus: VM-level isolation on a multi-tenant container platform",
     "link": "https://netflixtechblog.com/single-tenant-titus-vm-level-isolation-on-a-multi-tenant-container-platform-6d8b1909d163?source=rss----2615bd06b42e---4",
     "pub_date": "22 Oct 2026",
@@ -2945,7 +2945,7 @@
     ]
   },
   {
-    "id": "stripe_eng_3210842362729799849",
+    "id": "stripe_eng_4168840274809043117",
     "title": "Trends from Money20/20 2026: The rise of “hidden” financial services",
     "link": "https://stripe.com/blog/trends-from-money20-20-2026-the-rise-of-hidden-financial-services",
     "pub_date": "22 Oct 2026",
@@ -2962,7 +2962,7 @@
     ]
   },
   {
-    "id": "martin_fowler_4432325486205582762",
+    "id": "martin_fowler_1717578583457895950",
     "title": "Fragments: October 21",
     "link": "https://martinfowler.com/fragments/2026-10-21.html",
     "pub_date": "21 Oct 2026",
@@ -2979,7 +2979,7 @@
     ]
   },
   {
-    "id": "simon_willison_6773305385940181222",
+    "id": "simon_willison_3201928881718244243",
     "title": "Battle Drones - a vibe coded RTS with audio-based multiplayer",
     "link": "https://simonwillison.net/2026/Oct/20/battledrones/",
     "pub_date": "20 Oct 2026",
@@ -2996,7 +2996,7 @@
     ]
   },
   {
-    "id": "datadog_eng_6888417561595073579",
+    "id": "datadog_eng_7636820235747103668",
     "title": "Beyond container image signing: How we enforce software supply chain policies at Datadog",
     "link": "https://www.datadoghq.com/blog/engineering/software-supply-chain-policy-enforcement/",
     "pub_date": "20 Oct 2026",
@@ -3014,7 +3014,7 @@
     ]
   },
   {
-    "id": "fareed_khan_medium_6882793836279753741",
+    "id": "fareed_khan_medium_3202464835407701997",
     "title": "Building Dynamic Workflows: A New Agentic System",
     "link": "https://levelup.gitconnected.com/building-dynamic-workflows-a-new-agentic-system-d304abd20dd0?source=rss-b856005e5ecd------2",
     "pub_date": "19 Oct 2026",
@@ -3031,7 +3031,7 @@
     ]
   },
   {
-    "id": "stripe_eng_1469695232868344520",
+    "id": "stripe_eng_6728623825299205104",
     "title": "Stripe survey: Four trends reshaping how SaaS platforms compete in the AI era",
     "link": "https://stripe.com/blog/saas-platform-trends-in-AI-era",
     "pub_date": "19 Oct 2026",
@@ -3048,7 +3048,7 @@
     ]
   },
   {
-    "id": "netflix_1466276227050293316",
+    "id": "netflix_5463566914249125204",
     "title": "Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale",
     "link": "https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf?source=rss----2615bd06b42e---4",
     "pub_date": "16 Oct 2026",
@@ -3066,7 +3066,7 @@
     ]
   },
   {
-    "id": "stripe_eng_7487798704728490708",
+    "id": "stripe_eng_2815824257376117086",
     "title": "New ways for fintechs to move money and expand globally",
     "link": "https://stripe.com/blog/new-ways-for-fintechs-to-move-money-and-expand-globally",
     "pub_date": "16 Oct 2026",
@@ -3083,7 +3083,7 @@
     ]
   },
   {
-    "id": "martin_fowler_8006670880788299862",
+    "id": "martin_fowler_9046329585030766502",
     "title": "When Software Meets Hardware",
     "link": "https://martinfowler.com/articles/software-meets-hardware.html",
     "pub_date": "15 Oct 2026",
@@ -3100,7 +3100,7 @@
     ]
   },
   {
-    "id": "netflix_8366936426873867960",
+    "id": "netflix_4810781688937290633",
     "title": "Integrating Netflix’s Foundation Model into Personalization applications",
     "link": "https://netflixtechblog.com/integrating-netflixs-foundation-model-into-personalization-applications-cf176b5860eb?source=rss----2615bd06b42e---4",
     "pub_date": "14 Oct 2026",
@@ -3117,7 +3117,7 @@
     ]
   },
   {
-    "id": "martin_fowler_7940834261561472915",
+    "id": "martin_fowler_4240973307958317857",
     "title": "Build your slide template",
     "link": "https://martinfowler.com/articles/never-send-slides/build-your-slide-template.html",
     "pub_date": "14 Oct 2026",
@@ -3134,7 +3134,7 @@
     ]
   },
   {
-    "id": "simon_willison_122983282074733518",
+    "id": "simon_willison_6239470123509971176",
     "title": "Hello Python 3.15, goodbye 3.10, and now I can use 3.11",
     "link": "https://simonwillison.net/2026/Oct/12/python-3-15/",
     "pub_date": "12 Oct 2026",
@@ -3151,7 +3151,7 @@
     ]
   },
   {
-    "id": "simon_willison_7725728508823025370",
+    "id": "simon_willison_6118468513999727679",
     "title": "A new feature for my blog, built using my voice",
     "link": "https://simonwillison.net/2026/Oct/9/built-using-my-voice/",
     "pub_date": "09 Oct 2026",
@@ -3168,7 +3168,7 @@
     ]
   },
   {
-    "id": "simon_willison_5155724541306939010",
+    "id": "simon_willison_566880824387024227",
     "title": "Claude Haiku 5.5",
     "link": "https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/",
     "pub_date": "07 Oct 2026",
@@ -3185,7 +3185,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_8647080640800466046",
+    "id": "mitchell_hashimoto_6038958077220678958",
     "title": "A Terminal Protocol for Program Status (OSC 7501)",
     "link": "https://mitchellh.com/writing/program-status-osc7501",
     "pub_date": "06 Oct 2026",
@@ -3202,7 +3202,7 @@
     ]
   },
   {
-    "id": "datadog_eng_2903745181754494323",
+    "id": "datadog_eng_2117731532959109565",
     "title": "How we extended Apache DataFusion to execute one query across many machines",
     "link": "https://www.datadoghq.com/blog/engineering/distributed-datafusion/",
     "pub_date": "01 Oct 2026",
@@ -3221,7 +3221,7 @@
     ]
   },
   {
-    "id": "datadog_eng_2523420562074729928",
+    "id": "datadog_eng_4814960766392154387",
     "title": "How we built an async-aware Python profiler",
     "link": "https://www.datadoghq.com/blog/engineering/async-python-profiler/",
     "pub_date": "30 Sep 2026",
@@ -3238,7 +3238,7 @@
     ]
   },
   {
-    "id": "dropbox_tech_2507758470669367476",
+    "id": "dropbox_tech_5326332498098120655",
     "title": "Evolving our calendar assistant Reclaim to be AI-native without starting over",
     "link": "https://dropbox.tech/machine-learning/evolving-calendar-assistant-reclaim-to-be-ai-native",
     "pub_date": "29 Sep 2026",
@@ -3255,7 +3255,7 @@
     ]
   },
   {
-    "id": "julia_evans_2898784040770022258",
+    "id": "julia_evans_1124792086626719980",
     "title": "Replacing the old battery on rechargeable bike lights",
     "link": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
     "pub_date": "27 Sep 2026",
@@ -3272,7 +3272,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_medium_5094399971849371132",
+    "id": "arjun_prabhulal_medium_3893756562149841764",
     "title": "How I built semantic search over 300 million plus academic papers",
     "link": "https://medium.com/ai-cloud-lab/how-i-built-semantic-search-over-300-million-plus-academic-papers-f05035a50369?source=rss-53e5967c7672------2",
     "pub_date": "25 Sep 2026",
@@ -3291,7 +3291,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_910608717488917303",
+    "id": "arjun_prabhulal_blog_133189223755373494",
     "title": "How I Built Semantic Search Over 300 Million Plus Academic Papers",
     "link": "https://arjunprabhulal.com/how-i-built-semantic-search-300m-academic-papers/",
     "pub_date": "25 Sep 2026",
@@ -3308,7 +3308,7 @@
     ]
   },
   {
-    "id": "dropbox_tech_5227058656792422310",
+    "id": "dropbox_tech_394703717249759273",
     "title": "Dropbox CTO Ali Dasdan on moving from AI adoption to transformation",
     "link": "https://dropbox.tech/culture/learnings-from-deploying-ai-at-company-scale",
     "pub_date": "23 Sep 2026",
@@ -3326,7 +3326,7 @@
     ]
   },
   {
-    "id": "dropbox_tech_8562536861121085120",
+    "id": "dropbox_tech_4701994227284876473",
     "title": "Introducing our new Dropbox API documentation",
     "link": "https://dropbox.tech/developers/new-dropbox-api-documentation",
     "pub_date": "21 Sep 2026",
@@ -3343,7 +3343,7 @@
     ]
   },
   {
-    "id": "dan_luu_1162564319760596504",
+    "id": "dan_luu_7023000060415277564",
     "title": "There's no point at which turning your brain off will work",
     "link": "https://danluu.com/brain-off/",
     "pub_date": "18 Sep 2026",
@@ -3360,7 +3360,7 @@
     ]
   },
   {
-    "id": "dan_luu_1951985207493055000",
+    "id": "dan_luu_7207092042979270118",
     "title": "How well do agents use test/verification techniques?",
     "link": "https://danluu.com/agentic-testing/",
     "pub_date": "07 Sep 2026",
@@ -3377,7 +3377,7 @@
     ]
   },
   {
-    "id": "dan_luu_8656376351827725269",
+    "id": "dan_luu_3641930414402763659",
     "title": "Ed Zitron's AI prediction track record",
     "link": "https://danluu.com/zitron/",
     "pub_date": "01 Sep 2026",
@@ -3394,7 +3394,7 @@
     ]
   },
   {
-    "id": "datadog_eng_4805186741859189953",
+    "id": "datadog_eng_3084829144154850072",
     "title": "Making Rust observability reliable at scale with OpenTelemetry",
     "link": "https://www.datadoghq.com/blog/engineering/rust-tracing-opentelemetry/",
     "pub_date": "01 Sep 2026",
@@ -3413,7 +3413,7 @@
     ]
   },
   {
-    "id": "dropbox_tech_9057646033914218624",
+    "id": "dropbox_tech_2684079892361494526",
     "title": "Testing cookie behavior across hundreds of web surfaces with our in-house auditor",
     "link": "https://dropbox.tech/security/how-our-inhouse-auditor-tests-cookie-behavior-across-hundreds-of-web-surfaces",
     "pub_date": "31 Aug 2026",
@@ -3430,7 +3430,7 @@
     ]
   },
   {
-    "id": "dan_luu_7402489528044221239",
+    "id": "dan_luu_3528199540892907977",
     "title": "Bug blindness",
     "link": "https://danluu.com/bug-blind/",
     "pub_date": "30 Aug 2026",
@@ -3447,7 +3447,7 @@
     ]
   },
   {
-    "id": "dan_luu_8845183077927976872",
+    "id": "dan_luu_1578207295939597146",
     "title": "There's no reason for software to be slow anymore",
     "link": "https://danluu.com/no-slow/",
     "pub_date": "21 Aug 2026",
@@ -3464,7 +3464,7 @@
     ]
   },
   {
-    "id": "datadog_eng_4865719289301063896",
+    "id": "datadog_eng_8661385871243067829",
     "title": "20× the CI traffic without getting slower: How we rebuilt Git serving at Datadog",
     "link": "https://www.datadoghq.com/blog/engineering/gitretriever/",
     "pub_date": "19 Aug 2026",
@@ -3482,7 +3482,7 @@
     ]
   },
   {
-    "id": "dropbox_tech_7101247316592045050",
+    "id": "dropbox_tech_2191994160300430505",
     "title": "Improving infrastructure efficiency for growing demand in the age of AI",
     "link": "https://dropbox.tech/infrastructure/improving-infrastructure-efficiency-for-growing-demand-in-the-age-of-ai",
     "pub_date": "18 Aug 2026",
@@ -3499,7 +3499,7 @@
     ]
   },
   {
-    "id": "dan_luu_1474703477490568212",
+    "id": "dan_luu_6425628860514472708",
     "title": "The benchmarkpocalypse",
     "link": "https://danluu.com/benchpocalypse/",
     "pub_date": "17 Aug 2026",
@@ -3516,7 +3516,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_medium_2458707081074920825",
+    "id": "arjun_prabhulal_medium_3397018893913565037",
     "title": "Building a Local, Multimodal AI Terminal Agent with Gemma 4",
     "link": "https://medium.com/google-developer-experts/building-a-local-multimodal-ai-terminal-agent-with-gemma-4-4fbaa50eb14b?source=rss-53e5967c7672------2",
     "pub_date": "12 Aug 2026",
@@ -3534,7 +3534,7 @@
     ]
   },
   {
-    "id": "datadog_eng_4843485920328060581",
+    "id": "datadog_eng_4915509256401755056",
     "title": "How we improved APM Java startup by encoding a prefix trie as a JVM constant",
     "link": "https://www.datadoghq.com/blog/engineering/improving-apm-java-startup-with-a-prefix-trie/",
     "pub_date": "11 Aug 2026",
@@ -3552,7 +3552,7 @@
     ]
   },
   {
-    "id": "dan_luu_7372117007314204644",
+    "id": "dan_luu_938049612059661806",
     "title": "How does programming language affect token efficiency and correctness?",
     "link": "https://danluu.com/pl-tokens/",
     "pub_date": "09 Aug 2026",
@@ -3569,7 +3569,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_medium_8868394230461676483",
+    "id": "arjun_prabhulal_medium_2860481002953584277",
     "title": "Building a RAG Agent with Google ADK, Antigravity SDK, Agent Skills, A2UI, and Gemini Enterprise…",
     "link": "https://medium.com/google-cloud/building-a-rag-agent-with-google-adk-antigravity-sdk-agent-skills-a2ui-and-gemini-enterprise-972c1f18f9be?source=rss-53e5967c7672------2",
     "pub_date": "02 Aug 2026",
@@ -3587,7 +3587,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_7779117270341799705",
+    "id": "mitchell_hashimoto_7259967452565487298",
     "title": "Superlogical",
     "link": "https://mitchellh.com/writing/superlogical",
     "pub_date": "29 Jul 2026",
@@ -3604,7 +3604,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_977727174782568495",
+    "id": "arjun_prabhulal_blog_8512177938066928647",
     "title": "Four Layers of Agent Engineering",
     "link": "https://arjunprabhulal.com/graph-harness-loop-context/",
     "pub_date": "29 Jul 2026",
@@ -3621,7 +3621,7 @@
     ]
   },
   {
-    "id": "antirez_8097646335338022773",
+    "id": "antirez_8975540072094898835",
     "title": "The real AI risk is inside the labs",
     "link": "http://antirez.com/news/172",
     "pub_date": "28 Jul 2026",
@@ -3638,7 +3638,7 @@
     ]
   },
   {
-    "id": "antirez_7299013480804830290",
+    "id": "antirez_2685631553425484252",
     "title": "Being Linux Torvalds",
     "link": "http://antirez.com/news/171",
     "pub_date": "25 Jul 2026",
@@ -3656,7 +3656,7 @@
     ]
   },
   {
-    "id": "dan_luu_607409601332845372",
+    "id": "dan_luu_9108990077607159702",
     "title": "Bad benchmarks and evals: Senior SWE-Bench, napkin math, and winter tires",
     "link": "https://danluu.com/exercise-7/",
     "pub_date": "23 Jul 2026",
@@ -3673,7 +3673,7 @@
     ]
   },
   {
-    "id": "antirez_364957297088109509",
+    "id": "antirez_8058667044785405422",
     "title": "Not just development, distribution of software may change as well",
     "link": "http://antirez.com/news/170",
     "pub_date": "22 Jul 2026",
@@ -3690,7 +3690,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_3277564684591112703",
+    "id": "mitchell_hashimoto_3840789393358725385",
     "title": "Everyone Should Know SIMD",
     "link": "https://mitchellh.com/writing/everyone-should-know-simd",
     "pub_date": "22 Jul 2026",
@@ -3707,7 +3707,7 @@
     ]
   },
   {
-    "id": "datadog_eng_7375056315628645251",
+    "id": "datadog_eng_4606771322563685564",
     "title": "Unbiased Java CPU profiling with JFR in JDK 25",
     "link": "https://www.datadoghq.com/blog/engineering/jfr-cpu-time-profiling/",
     "pub_date": "22 Jul 2026",
@@ -3725,7 +3725,7 @@
     ]
   },
   {
-    "id": "julia_evans_8417642338695253973",
+    "id": "julia_evans_822237842065622745",
     "title": "Some more things about Django I've been enjoying",
     "link": "https://jvns.ca/blog/2026/07/21/more-nice-django-things/",
     "pub_date": "21 Jul 2026",
@@ -3742,7 +3742,7 @@
     ]
   },
   {
-    "id": "dropbox_tech_2936171545242143250",
+    "id": "dropbox_tech_2647603020238923184",
     "title": "How our universal content processing platform Riviera evolved for AI and beyond",
     "link": "https://dropbox.tech/infrastructure/how-our-universal-content-processing-platform-riviera-evolved-for-ai-and-beyond",
     "pub_date": "20 Jul 2026",
@@ -3759,7 +3759,7 @@
     ]
   },
   {
-    "id": "julia_evans_1561360698757814811",
+    "id": "julia_evans_6026606906381001624",
     "title": "Learning a few things about running SQLite",
     "link": "https://jvns.ca/blog/2026/07/17/learning-about-running-sqlite/",
     "pub_date": "17 Jul 2026",
@@ -3776,7 +3776,7 @@
     ]
   },
   {
-    "id": "antirez_4396676164500240144",
+    "id": "antirez_5125472868615466060",
     "title": "Control the ideas, not the code",
     "link": "http://antirez.com/news/169",
     "pub_date": "13 Jul 2026",
@@ -3793,7 +3793,7 @@
     ]
   },
   {
-    "id": "dan_luu_2313409318236628844",
+    "id": "dan_luu_3827978542632088844",
     "title": "Agentic test processes, LLM benchmarks, and other notes on agentic coding from Galapagos Island",
     "link": "https://danluu.com/ai-coding/",
     "pub_date": "03 Jul 2026",
@@ -3810,7 +3810,7 @@
     ]
   },
   {
-    "id": "datadog_eng_8558284814892555971",
+    "id": "datadog_eng_5715009997739476047",
     "title": "How we measure data completeness at scale",
     "link": "https://www.datadoghq.com/blog/engineering/data-pipeline-completeness/",
     "pub_date": "01 Jul 2026",
@@ -3829,7 +3829,7 @@
     ]
   },
   {
-    "id": "dropbox_tech_2565305530716992005",
+    "id": "dropbox_tech_2626414702929531324",
     "title": "How we used DSPy to turn AI evaluations into better responses in Dash chat",
     "link": "https://dropbox.tech/machine-learning/how-we-turned-ai-evaluations-into-better-responses-in-dash-chat",
     "pub_date": "25 Jun 2026",
@@ -3846,7 +3846,7 @@
     ]
   },
   {
-    "id": "datadog_eng_6654047396946286628",
+    "id": "datadog_eng_5857931271549158807",
     "title": "How we migrated a live routing system using AI-assisted refactoring",
     "link": "https://www.datadoghq.com/blog/engineering/ai-assisted-storage-migration/",
     "pub_date": "23 Jun 2026",
@@ -3864,7 +3864,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_4844474409546212107",
+    "id": "mitchell_hashimoto_4189527158703633777",
     "title": "Pledging Another $400,000 to the Zig Software Foundation",
     "link": "https://mitchellh.com/writing/zig-donation-2026",
     "pub_date": "21 Jun 2026",
@@ -3881,7 +3881,7 @@
     ]
   },
   {
-    "id": "dropbox_tech_7996134338086494708",
+    "id": "dropbox_tech_5722775574087494093",
     "title": "How Dropbox uses MCP and Dash to close the design-to-code security gap",
     "link": "https://dropbox.tech/security/dropbox-mcp-dash-design-code-security",
     "pub_date": "12 Jun 2026",
@@ -3899,7 +3899,7 @@
     ]
   },
   {
-    "id": "antirez_8749999784180295691",
+    "id": "antirez_2526858686454734710",
     "title": "A new era for software testing",
     "link": "http://antirez.com/news/168",
     "pub_date": "07 Jun 2026",
@@ -3916,7 +3916,7 @@
     ]
   },
   {
-    "id": "datadog_eng_512318825450416044",
+    "id": "datadog_eng_7893813369559165267",
     "title": "When failover isn’t safe: Building high-availability PostgreSQL on Kubernetes",
     "link": "https://www.datadoghq.com/blog/engineering/postgresql-ha-kubernetes/",
     "pub_date": "04 Jun 2026",
@@ -3935,7 +3935,7 @@
     ]
   },
   {
-    "id": "antirez_7103814953331704852",
+    "id": "antirez_6491499939388885015",
     "title": "Distributing LLM inference in DwarfStar",
     "link": "http://antirez.com/news/167",
     "pub_date": "25 May 2026",
@@ -3954,7 +3954,7 @@
     ]
   },
   {
-    "id": "antirez_3599478978885341354",
+    "id": "antirez_6926843532117470192",
     "title": "Alternatives for the EDIT tool of LLM agents",
     "link": "http://antirez.com/news/166",
     "pub_date": "19 May 2026",
@@ -3971,7 +3971,7 @@
     ]
   },
   {
-    "id": "julia_evans_9199220510352888079",
+    "id": "julia_evans_992141657984233990",
     "title": "Moving away from Tailwind, and learning to structure my CSS",
     "link": "https://jvns.ca/blog/2026/05/15/moving-away-from-tailwind--and-learning-to-structure-my-css-/",
     "pub_date": "15 May 2026",
@@ -3988,7 +3988,7 @@
     ]
   },
   {
-    "id": "antirez_2576060879728216016",
+    "id": "antirez_5670695664763354081",
     "title": "A few words on DS4",
     "link": "http://antirez.com/news/165",
     "pub_date": "14 May 2026",
@@ -4005,7 +4005,7 @@
     ]
   },
   {
-    "id": "antirez_1521822985686760570",
+    "id": "antirez_8772301231952994679",
     "title": "Redis array type: short story of a long development",
     "link": "http://antirez.com/news/164",
     "pub_date": "04 May 2026",
@@ -4022,7 +4022,7 @@
     ]
   },
   {
-    "id": "julia_evans_7204503555376368492",
+    "id": "julia_evans_3771076080719130444",
     "title": "Links to CSS colour palettes",
     "link": "https://jvns.ca/blog/2026/05/04/css-colour-palettes/",
     "pub_date": "04 May 2026",
@@ -4039,7 +4039,7 @@
     ]
   },
   {
-    "id": "julia_evans_2468851616029227698",
+    "id": "julia_evans_8434236566965816762",
     "title": "Testing Vue components in the browser",
     "link": "https://jvns.ca/blog/2026/05/02/testing-vue-components-in-the-browser/",
     "pub_date": "02 May 2026",
@@ -4056,7 +4056,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_8556806398416512107",
+    "id": "mitchell_hashimoto_7489003555578533495",
     "title": "Ghostty Is Leaving GitHub",
     "link": "https://mitchellh.com/writing/ghostty-leaving-github",
     "pub_date": "28 Apr 2026",
@@ -4073,7 +4073,7 @@
     ]
   },
   {
-    "id": "antirez_9131772536245032073",
+    "id": "antirez_2879845717512555358",
     "title": "AI cybersecurity is not proof of work",
     "link": "http://antirez.com/news/163",
     "pub_date": "16 Apr 2026",
@@ -4090,7 +4090,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_3073999788848975938",
+    "id": "mitchell_hashimoto_8494506047696945248",
     "title": "Simdutf Can Now Be Used Without libc++ or libc++abi",
     "link": "https://mitchellh.com/writing/simdutf-no-libcxx",
     "pub_date": "15 Apr 2026",
@@ -4107,7 +4107,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_7357326241304687170",
+    "id": "mitchell_hashimoto_5420734053543882588",
     "title": "The Building Block Economy",
     "link": "https://mitchellh.com/writing/building-block-economy",
     "pub_date": "07 Apr 2026",
@@ -4124,7 +4124,7 @@
     ]
   },
   {
-    "id": "julia_evans_1432014335753145638",
+    "id": "julia_evans_2439751878211919828",
     "title": "Examples for the tcpdump and dig man pages",
     "link": "https://jvns.ca/blog/2026/03/10/examples-for-the-tcpdump-and-dig-man-pages/",
     "pub_date": "10 Mar 2026",
@@ -4141,7 +4141,7 @@
     ]
   },
   {
-    "id": "antirez_5694934837035279727",
+    "id": "antirez_6186493827572821489",
     "title": "GNU and the AI reimplementations",
     "link": "http://antirez.com/news/162",
     "pub_date": "08 Mar 2026",
@@ -4158,7 +4158,7 @@
     ]
   },
   {
-    "id": "antirez_3876642790064996415",
+    "id": "antirez_4961091697462663022",
     "title": "Redis patterns for coding",
     "link": "http://antirez.com/news/161",
     "pub_date": "01 Mar 2026",
@@ -4176,7 +4176,7 @@
     ]
   },
   {
-    "id": "antirez_5003127088424670722",
+    "id": "antirez_9151500235769343682",
     "title": "Implementing a clear room Z80 / ZX Spectrum emulator with Claude Code",
     "link": "http://antirez.com/news/160",
     "pub_date": "24 Feb 2026",
@@ -4194,7 +4194,7 @@
     ]
   },
   {
-    "id": "julia_evans_3716699842435549837",
+    "id": "julia_evans_9066371681285787903",
     "title": "Notes on clarifying man pages",
     "link": "https://jvns.ca/blog/2026/02/18/man-pages/",
     "pub_date": "18 Feb 2026",
@@ -4211,7 +4211,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_1227254048201155816",
+    "id": "mitchell_hashimoto_3082105375677483739",
     "title": "My AI Adoption Journey",
     "link": "https://mitchellh.com/writing/my-ai-adoption-journey",
     "pub_date": "05 Feb 2026",
@@ -4228,7 +4228,7 @@
     ]
   },
   {
-    "id": "antirez_3569029246321897566",
+    "id": "antirez_734492490585122858",
     "title": "Automatic programming",
     "link": "http://antirez.com/news/159",
     "pub_date": "31 Jan 2026",
@@ -4245,7 +4245,7 @@
     ]
   },
   {
-    "id": "julia_evans_8574002920767549553",
+    "id": "julia_evans_2237612952599828783",
     "title": "Some notes on starting to use Django",
     "link": "https://jvns.ca/blog/2026/01/27/some-notes-on-starting-to-use-django/",
     "pub_date": "27 Jan 2026",
@@ -4262,7 +4262,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_4746215713977966762",
+    "id": "mitchell_hashimoto_7074754711353477888",
     "title": "Don't Trip[wire] Yourself: Testing Error Recovery in Zig",
     "link": "https://mitchellh.com/writing/tripwire",
     "pub_date": "21 Jan 2026",
@@ -4279,7 +4279,7 @@
     ]
   },
   {
-    "id": "antirez_1280945097365114107",
+    "id": "antirez_9023547514777579721",
     "title": "Don't fall into the anti-AI hype",
     "link": "http://antirez.com/news/158",
     "pub_date": "11 Jan 2026",
@@ -4296,7 +4296,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_4173196754537733672",
+    "id": "mitchell_hashimoto_1155068842010781096",
     "title": "Finding and Fixing Ghostty's Largest Memory Leak",
     "link": "https://mitchellh.com/writing/ghostty-memory-leak-fix",
     "pub_date": "10 Jan 2026",
@@ -4313,7 +4313,7 @@
     ]
   },
   {
-    "id": "julia_evans_1417722552644080262",
+    "id": "julia_evans_3899947084330648317",
     "title": "A data model for Git (and other docs updates)",
     "link": "https://jvns.ca/blog/2026/01/08/a-data-model-for-git/",
     "pub_date": "08 Jan 2026",
@@ -4330,7 +4330,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_7168565476492419733",
+    "id": "arjun_prabhulal_blog_8542393852286297452",
     "title": "Top 30 AI/ML Terms Every Developer Should Know",
     "link": "https://arjunprabhulal.com/ai-ml-essential-terms/",
     "pub_date": "07 Dec 2025",
@@ -4347,7 +4347,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_162971984801240500",
+    "id": "mitchell_hashimoto_6067501391707244731",
     "title": "Ghostty Is Now Non-Profit",
     "link": "https://mitchellh.com/writing/ghostty-non-profit",
     "pub_date": "03 Dec 2025",
@@ -4364,7 +4364,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_6644868043787981941",
+    "id": "arjun_prabhulal_blog_5075387815576352611",
     "title": "Google ADK - MCP Toolbox for Databases (PostgreSQL)",
     "link": "https://arjunprabhulal.com/adk-mcp-toolbox/",
     "pub_date": "27 Nov 2025",
@@ -4381,7 +4381,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_2086598218545970550",
+    "id": "arjun_prabhulal_blog_4134726933560976619",
     "title": "Google ADK - Events",
     "link": "https://arjunprabhulal.com/adk-events/",
     "pub_date": "26 Nov 2025",
@@ -4398,7 +4398,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_3064942458605472036",
+    "id": "arjun_prabhulal_blog_464533219338931426",
     "title": "Google ADK - Artifacts",
     "link": "https://arjunprabhulal.com/adk-artifacts/",
     "pub_date": "26 Nov 2025",
@@ -4415,7 +4415,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_385342610341012942",
+    "id": "arjun_prabhulal_blog_7914116879141789606",
     "title": "Google ADK - Callbacks",
     "link": "https://arjunprabhulal.com/adk-callbacks/",
     "pub_date": "26 Nov 2025",
@@ -4432,7 +4432,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_6779900798090778051",
+    "id": "arjun_prabhulal_blog_2908151279163395419",
     "title": "Google ADK - Context Management",
     "link": "https://arjunprabhulal.com/adk-context-management/",
     "pub_date": "26 Nov 2025",
@@ -4450,7 +4450,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_6500254728970120503",
+    "id": "arjun_prabhulal_blog_869729750705611832",
     "title": "Google ADK - Model Context Protocol (MCP)",
     "link": "https://arjunprabhulal.com/adk-mcp-deep-dive/",
     "pub_date": "26 Nov 2025",
@@ -4468,7 +4468,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_7095360386145696929",
+    "id": "arjun_prabhulal_blog_8481246484339756531",
     "title": "Google ADK - Session, State & Memory",
     "link": "https://arjunprabhulal.com/adk-sessions-state/",
     "pub_date": "26 Nov 2025",
@@ -4486,7 +4486,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_1584884907518835514",
+    "id": "arjun_prabhulal_blog_2451201127088196386",
     "title": "Google ADK - Third Party Tools (GitHub, Firecrawl)",
     "link": "https://arjunprabhulal.com/adk-third-party-tools-github/",
     "pub_date": "25 Nov 2025",
@@ -4503,7 +4503,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_8159711640732007109",
+    "id": "arjun_prabhulal_blog_164571278968352202",
     "title": "Google ADK - Multi-Tool Agents",
     "link": "https://arjunprabhulal.com/adk-multi-tool-agent/",
     "pub_date": "25 Nov 2025",
@@ -4520,7 +4520,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_3455724733124969821",
+    "id": "arjun_prabhulal_blog_6510099572555166939",
     "title": "Google ADK - OpenAPI Tools with Authentication",
     "link": "https://arjunprabhulal.com/adk-custom-tools-openapi/",
     "pub_date": "25 Nov 2025",
@@ -4537,7 +4537,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_86503807609155142",
+    "id": "arjun_prabhulal_blog_4180059989718065520",
     "title": "Google ADK - Custom Function Tools",
     "link": "https://arjunprabhulal.com/adk-custom-tools-function/",
     "pub_date": "25 Nov 2025",
@@ -4554,7 +4554,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_blog_4513027724653338787",
+    "id": "arjun_prabhulal_blog_756285567518250698",
     "title": "Google ADK - Built-in Tools (Vertex AI Search)",
     "link": "https://arjunprabhulal.com/adk-builtin-tools-vertex-search/",
     "pub_date": "25 Nov 2025",
@@ -4571,7 +4571,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_medium_9036353897366004893",
+    "id": "arjun_prabhulal_medium_8392555107871694110",
     "title": "Build AI Agents with Google ADK Visual Agent Builder",
     "link": "https://medium.com/ai-cloud-lab/build-ai-agents-with-google-adk-visual-agent-builder-1b2d81ce95e7?source=rss-53e5967c7672------2",
     "pub_date": "14 Nov 2025",
@@ -4588,7 +4588,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_medium_2919539247096415206",
+    "id": "arjun_prabhulal_medium_7563799089907548333",
     "title": "RAG Simplified with File Search Tool",
     "link": "https://medium.com/google-cloud/rag-simplified-with-file-search-tool-e17098838bc0?source=rss-53e5967c7672------2",
     "pub_date": "13 Nov 2025",
@@ -4605,7 +4605,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_medium_5095543328222164406",
+    "id": "arjun_prabhulal_medium_2384545082937861664",
     "title": "How to Build a Production-Grade RAG with ADK & Vertex AI RAG Engine via the Agent Starter Pack…",
     "link": "https://medium.com/google-cloud/how-to-build-a-production-grade-rag-with-adk-vertex-ai-rag-engine-via-the-agent-starter-pack-7e39e9cfe856?source=rss-53e5967c7672------2",
     "pub_date": "03 Nov 2025",
@@ -4622,7 +4622,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_medium_4049973443151808625",
+    "id": "arjun_prabhulal_medium_4135301464022276335",
     "title": "Gemini CLI Extensions for Figma",
     "link": "https://medium.com/ai-cloud-lab/gemini-cli-extensions-for-figma-02fa7fb2f034?source=rss-53e5967c7672------2",
     "pub_date": "12 Oct 2025",
@@ -4639,7 +4639,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_7214633171743136252",
+    "id": "mitchell_hashimoto_1593910995763757222",
     "title": "Vibing a Non-Trivial Ghostty Feature",
     "link": "https://mitchellh.com/writing/non-trivial-vibing",
     "pub_date": "11 Oct 2025",
@@ -4656,7 +4656,7 @@
     ]
   },
   {
-    "id": "julia_evans_619120386959879274",
+    "id": "julia_evans_5879110782358617091",
     "title": "Notes on switching to Helix from vim",
     "link": "https://jvns.ca/blog/2025/10/10/notes-on-switching-to-helix-from-vim/",
     "pub_date": "10 Oct 2025",
@@ -4673,7 +4673,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_medium_5823346499614831537",
+    "id": "arjun_prabhulal_medium_1170134516461601010",
     "title": "Gemini CLI + Figma MCP Server -Turn Design into Code in Minutes",
     "link": "https://medium.com/google-cloud/gemini-cli-figma-mcp-server-turn-design-into-code-in-minutes-88ba219615c6?source=rss-53e5967c7672------2",
     "pub_date": "08 Oct 2025",
@@ -4690,7 +4690,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_4243361384446150305",
+    "id": "mitchell_hashimoto_3835341596839388298",
     "title": "Zig Builds Are Getting Faster",
     "link": "https://mitchellh.com/writing/zig-builds-getting-faster",
     "pub_date": "03 Oct 2025",
@@ -4707,7 +4707,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_medium_1686353529112096627",
+    "id": "arjun_prabhulal_medium_6804468236681815498",
     "title": "How I Built an AI Shopping Assistant on GKE with Google ADK + MCP (GKE Hackathon)",
     "link": "https://medium.com/google-cloud/how-i-built-an-ai-shopping-assistant-on-gke-with-google-adk-mcp-gke-hackathon-0c8675d8aa6b?source=rss-53e5967c7672------2",
     "pub_date": "22 Sep 2025",
@@ -4725,7 +4725,7 @@
     ]
   },
   {
-    "id": "mitchell_hashimoto_4436823219942762742",
+    "id": "mitchell_hashimoto_3398881520618299650",
     "title": "Libghostty Is Coming",
     "link": "https://mitchellh.com/writing/libghostty-is-coming",
     "pub_date": "22 Sep 2025",
@@ -4742,7 +4742,7 @@
     ]
   },
   {
-    "id": "arjun_prabhulal_medium_3764534235284378774",
+    "id": "arjun_prabhulal_medium_2805044702192081358",
     "title": "Build a RAG Pipeline with Gemini Embeddings and Vector Search-A Deep Dive (Full Code)",
     "link": "https://medium.com/google-cloud/build-a-rag-pipeline-with-gemini-embeddings-and-vector-search-a-deep-dive-full-code-bcd521ad9e1c?source=rss-53e5967c7672------2",
     "pub_date": "15 Sep 2025",
@@ -4759,7 +4759,7 @@
     ]
   },
   {
-    "id": "julia_evans_7856604004285334147",
+    "id": "julia_evans_3625560313744477313",
     "title": "New zine: The Secret Rules of the Terminal",
     "link": "https://jvns.ca/blog/2025/06/24/new-zine--the-secret-rules-of-the-terminal/",
     "pub_date": "26 Jun 2025",
@@ -4776,7 +4776,7 @@
     ]
   },
   {
-    "id": "julia_evans_606602242817722391",
+    "id": "julia_evans_4611560101333930752",
     "title": "Using `make` to compile C programs (for non-C-programmers)",
     "link": "https://jvns.ca/blog/2025/06/10/how-to-compile-a-c-program/",
     "pub_date": "10 Jun 2025",
@@ -4793,7 +4793,7 @@
     ]
   },
   {
-    "id": "julia_evans_3120778359061324856",
+    "id": "julia_evans_7390348900818309754",
     "title": "Standards for ANSI escape codes",
     "link": "https://jvns.ca/blog/2025/03/07/escape-code-standards/",
     "pub_date": "07 Mar 2025",
@@ -4810,7 +4810,7 @@
     ]
   },
   {
-    "id": "julia_evans_3185491123162777803",
+    "id": "julia_evans_8672087602143694382",
     "title": "How to add a directory to your PATH",
     "link": "https://jvns.ca/blog/2025/02/13/how-to-add-a-directory-to-your-path/",
     "pub_date": "13 Feb 2025",
@@ -4827,7 +4827,7 @@
     ]
   },
   {
-    "id": "dan_luu_6927256544756172360",
+    "id": "dan_luu_4890439270908670182",
     "title": "Steve Ballmer was an underrated CEO",
     "link": "https://danluu.com/ballmer/",
     "pub_date": "28 Oct 2024",
@@ -4844,7 +4844,7 @@
     ]
   },
   {
-    "id": "dan_luu_43563076599711946",
+    "id": "dan_luu_8661040433447643040",
     "title": "How good can you be at Codenames without knowing any words?",
     "link": "https://danluu.com/codenames/",
     "pub_date": "11 Aug 2024",
@@ -4861,7 +4861,7 @@
     ]
   },
   {
-    "id": "dan_luu_2255261351056695015",
+    "id": "dan_luu_2962224308975742243",
     "title": "A discussion of discussions on AI bias",
     "link": "https://danluu.com/ai-bias/",
     "pub_date": "16 Jun 2024",
@@ -4878,7 +4878,7 @@
     ]
   },
   {
-    "id": "dan_luu_3404078028874183257",
+    "id": "dan_luu_4134257457781161674",
     "title": "What the FTC got wrong in the Google antitrust investigation",
     "link": "https://danluu.com/ftc-google-antitrust/",
     "pub_date": "26 May 2024",
@@ -4895,7 +4895,7 @@
     ]
   },
   {
-    "id": "sidu_ponnappa_medium_4074226000091613266",
+    "id": "sidu_ponnappa_medium_6555537254946749908",
     "title": "7 things I wish I knew when I first played Legend of Zelda: Breath of the Wild",
     "link": "https://medium.com/@ponnappa/7-things-i-wish-i-knew-when-i-first-played-legend-of-zelda-breath-of-the-wild-863cc12e48f2?source=rss-e2e244e6c6b3------2",
     "pub_date": "25 Jul 2021",
@@ -4912,7 +4912,7 @@
     ]
   },
   {
-    "id": "sidu_ponnappa_medium_3515356810852404002",
+    "id": "sidu_ponnappa_medium_8322963853221610387",
     "title": "Clarity, Computers & Startups",
     "link": "https://medium.com/@ponnappa/clarity-computers-e730128260d6?source=rss-e2e244e6c6b3------2",
     "pub_date": "02 Mar 2021",
@@ -4930,7 +4930,7 @@
     ]
   },
   {
-    "id": "sidu_ponnappa_medium_341704382706052786",
+    "id": "sidu_ponnappa_medium_8511408258694321522",
     "title": "How to set KRAs? #TwitterQuestions",
     "link": "https://medium.com/@ponnappa/how-to-set-kras-twitterquestions-1ce925f0fd49?source=rss-e2e244e6c6b3------2",
     "pub_date": "24 Sep 2020",
@@ -4947,7 +4947,7 @@
     ]
   },
   {
-    "id": "sidu_ponnappa_medium_7895708190770096969",
+    "id": "sidu_ponnappa_medium_4265861727644359440",
     "title": "A better marketplace for talent",
     "link": "https://medium.com/@ponnappa/a-better-marketplace-for-talent-baf9783c19f5?source=rss-e2e244e6c6b3------2",
     "pub_date": "24 Jul 2020",
@@ -4964,7 +4964,7 @@
     ]
   },
   {
-    "id": "sidu_ponnappa_medium_2015044403362838361",
+    "id": "sidu_ponnappa_medium_3006426355076944449",
     "title": "Hiring programmers in India",
     "link": "https://medium.com/@ponnappa/hiring-programmers-in-india-7bc484affedb?source=rss-e2e244e6c6b3------2",
     "pub_date": "27 Jun 2020",
@@ -4981,7 +4981,7 @@
     ]
   },
   {
-    "id": "sidu_ponnappa_medium_826536231145251291",
+    "id": "sidu_ponnappa_medium_5330676962516167389",
     "title": "Principles of Product Development Flow",
     "link": "https://medium.com/@ponnappa/principles-of-product-development-flow-12045fe9f08b?source=rss-e2e244e6c6b3------2",
     "pub_date": "25 Apr 2020",
@@ -4998,7 +4998,7 @@
     ]
   },
   {
-    "id": "sidu_ponnappa_medium_6580668592168440465",
+    "id": "sidu_ponnappa_medium_4698496385669921428",
     "title": "Remote work after the pandemic",
     "link": "https://medium.com/@ponnappa/remote-work-after-the-pandemic-d2562e56f53b?source=rss-e2e244e6c6b3------2",
     "pub_date": "16 Mar 2020",
@@ -5015,7 +5015,7 @@
     ]
   },
   {
-    "id": "sidu_ponnappa_medium_9072489314213423855",
+    "id": "sidu_ponnappa_medium_5445227896363600124",
     "title": "The Paradox of Personal Growth",
     "link": "https://medium.com/@ponnappa/the-paradox-of-personal-growth-f6b19e33ae07?source=rss-e2e244e6c6b3------2",
     "pub_date": "04 Nov 2019",
@@ -5032,7 +5032,7 @@
     ]
   },
   {
-    "id": "sidu_ponnappa_medium_7213872353260326398",
+    "id": "sidu_ponnappa_medium_4743588789545754963",
     "title": "Good dog",
     "link": "https://medium.com/@ponnappa/good-dog-4ae391defeab?source=rss-e2e244e6c6b3------2",
     "pub_date": "29 Oct 2019",
@@ -5049,7 +5049,7 @@
     ]
   },
   {
-    "id": "sidu_ponnappa_medium_4768401019363289250",
+    "id": "sidu_ponnappa_medium_3422276806338496409",
     "title": "Superapp strategies",
     "link": "https://medium.com/@ponnappa/superapp-strategies-f39b24cb2849?source=rss-e2e244e6c6b3------2",
     "pub_date": "29 Oct 2019",
